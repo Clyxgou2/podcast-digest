@@ -1,0 +1,21 @@
+{
+  "addedAt": "2026-11-28T23:46:23Z",
+  "durationMin": 92,
+  "lang": "en",
+  "lines": [
+    "The podcast notes that AI integration in mathematics is creating a structural divergence between the superhuman 'discovery frontier' and the 'human understanding frontier'.",
+    "Speakers observe that mathematics is evolving into an observational science resembling astrophysics, where AI functions as a high-powered telescope revealing complex patterns for human interpretation.",
+    "The hosts argue that a mathematician's value is shifting from technical problem-solving to 'research taste,' requiring a vision to navigate an increasingly automated landscape.",
+    "Experts highlight that formal proof assistants like Lean are transforming mathematics by verifying logical consistency like computer code to check AI-generated proofs."
+  ],
+  "podcast": "The a16z Show",
+  "publishTime": 1795885403,
+  "seq": 9630491,
+  "status": "summarized",
+  "tags": [
+    "ai-labs",
+    "history"
+  ],
+  "title": "If AI Can Do the Math, What Do the Mathematicians Do?",
+  "url": "https://app.podwise.ai/dashboard/episodes/9630491"
+}
