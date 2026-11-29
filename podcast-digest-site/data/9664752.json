@@ -1,0 +1,23 @@
+{
+  "addedAt": "2026-11-29T02:46:24Z",
+  "durationMin": 120,
+  "hook": "→ 观点卡：AI 数据中心价值链与 Neocloud 商业模式",
+  "lang": "en",
+  "lines": [
+    "The hosts analyze Nebius (NBIS) as an emerging AI factory providing specialized, high-density GPU compute, highlighting both structural bull advantages and execution bear risks.",
+    "The bull case emphasizes that Nebius secures 50-60% of total capex through upfront customer prepayments, creating a negative working capital model that avoids high-cost debt.",
+    "The discussion notes that severe compute starvation allows providers to auction capacity at 15-20% premiums above peak list prices.",
+    "The participants argue that older GPU generations retain strong utility for inference tasks, extending their economic life beyond standard hardware innovation cycles."
+  ],
+  "podcast": "The Investor's Podcast (We Study Billionaires)  - The Investor’s Podcast Network",
+  "publishTime": 1795914000,
+  "seq": 9664752,
+  "status": "summarized",
+  "tags": [
+    "ai-infra",
+    "ai-capex",
+    "semiconductors"
+  ],
+  "title": "TIP865: Nebius (NBIS): Bull vs. Bear w/ Stig Brodersen, Ralph Summerford & Manish Karira",
+  "url": "https://app.podwise.ai/dashboard/episodes/9664752"
+}
