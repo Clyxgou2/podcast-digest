@@ -1,0 +1,21 @@
+{
+  "addedAt": "2026-11-29T14:46:24Z",
+  "durationMin": 18,
+  "lang": "en",
+  "lines": [
+    "Matic co-founder Mehul Nariyawala argues that the viable path to a general-purpose home humanoid requires starting with a high-frequency, dedicated cleaning utility to build consumer trust and scale data collection.",
+    "The company utilizes a vision-first navigation system with five cameras and local on-device AI processing to handle unstructured domestic environments while ensuring strict home privacy.",
+    "The current household robotics market is compared to the pre-iPhone era, where users tolerate primitive products because the core problem of home maintenance is pervasive and time-consuming.",
+    "Nariyawala notes that humanoid robots remain technology platforms rather than consumer goods because they currently lack a clearly defined, high-value chore they are uniquely positioned to solve."
+  ],
+  "podcast": "The a16z Show",
+  "publishTime": 1795950000,
+  "seq": 9669264,
+  "status": "summarized",
+  "tags": [
+    "robotics",
+    "consumer"
+  ],
+  "title": "Why the Road to Rosie Starts With a Vacuum | Matic",
+  "url": "https://app.podwise.ai/dashboard/episodes/9669264"
+}
