@@ -1,5 +1,53 @@
 [
  {
+  "addedAt": "2026-11-30T11:46:25Z",
+  "durationMin": 56,
+  "hook": "→ 观点卡：中美科技脱钩与AI硬件过剩",
+  "lang": "en",
+  "lines": [
+   "Louis-Vincent Gave argues that recent government interventions in American corporate affairs signal a structural shift toward US state-directed capitalism, prioritizing equity market stability over traditional rule-of-law norms.",
+   "The speaker notes that US semiconductor export restrictions have inadvertently accelerated China's industrial self-sufficiency, driving massive overcapacity in sectors like electric vehicles.",
+   "According to the guest, the current AI infrastructure boom is acting as an inflationary force by inflating capital and energy costs rather than serving as a deflationary catalyst.",
+   "The discussion highlights a bifurcation in the global technology stack between a high-end Western 'Ferrari' model and a cost-efficient Chinese 'BYD' approach to AI deployment."
+  ],
+  "podcast": "Odd Lots",
+  "publishTime": 1796029200,
+  "seq": 9688143,
+  "status": "summarized",
+  "tags": [
+   "geopolitics-trade",
+   "semiconductors",
+   "china",
+   "macro"
+  ],
+  "title": "Louis-Vincent Gave on the New State of US-China Relations",
+  "url": "https://app.podwise.ai/dashboard/episodes/9688143",
+  "id": "9688143"
+ },
+ {
+  "addedAt": "2026-11-30T11:46:23Z",
+  "durationMin": 73,
+  "hook": "→ 观点卡：CalPERS 私募股权与跟投策略改革",
+  "lang": "en",
+  "lines": [
+   "CalPERS' Head of Private Markets, Anton Orlich, details how the pension program transitioned from a third-quartile performer to top-decile status by prioritizing net returns over cost-cutting and maintaining consistent capital deployment across cycles.",
+   "Orlich argues that institutional scale is an enemy of returns, which they mitigate by utilizing co-investments and separately managed accounts to gain greater control and avoid pro-cyclical volatility.",
+   "The strategy emphasizes diversification into middle-market, growth, and venture capital, supported by a Total Portfolio Approach to align investments with long-term retirement security.",
+   "The guest highlights that secondary market transactions serve as a vital portfolio management tool for correcting vintage-year imbalances rather than acting solely as distress signals."
+  ],
+  "podcast": "Capital Allocators – Inside the Institutional Investment Industry",
+  "publishTime": 1796029200,
+  "seq": 9688168,
+  "status": "summarized",
+  "tags": [
+   "private-equity",
+   "venture-capital"
+  ],
+  "title": "CalPERS $250 Billion Private Equity Turnaround – Anton Orlich (EP.530)",
+  "url": "https://app.podwise.ai/dashboard/episodes/9688168",
+  "id": "9688168"
+ },
+ {
   "addedAt": "2026-11-29T14:46:24Z",
   "durationMin": 18,
   "lang": "en",
