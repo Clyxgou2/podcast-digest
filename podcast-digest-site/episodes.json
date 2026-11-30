@@ -1,5 +1,27 @@
 [
  {
+  "addedAt": "2026-11-30T14:46:24Z",
+  "durationMin": 50,
+  "lang": "en",
+  "lines": [
+   "Andrey Fradkin and Martin Casado argue that startup defensibility is frequently misunderstood, as traditional economic theory struggles to predict market power in volatile, disruptive technology environments.",
+   "The hosts note that true network effects require direct user interaction to increase product value, making them rare outside of two-sided marketplaces and communication platforms.",
+   "The speakers point out that data network effects are often overstated because the marginal utility of additional data is typically too small to serve as a durable competitive moat.",
+   "The discussion highlights that in rapidly growing markets, abundant white space allows multiple players to scale, meaning early-stage competition is less zero-sum than standard models suggest."
+  ],
+  "podcast": "The a16z Show",
+  "publishTime": 1796036400,
+  "seq": 9688642,
+  "status": "summarized",
+  "tags": [
+   "venture-capital",
+   "saas"
+  ],
+  "title": "What Actually Makes a Startup Defensible? | Andrey Fradkin",
+  "url": "https://app.podwise.ai/dashboard/episodes/9688642",
+  "id": "9688642"
+ },
+ {
   "addedAt": "2026-11-30T11:46:25Z",
   "durationMin": 56,
   "hook": "→ 观点卡：中美科技脱钩与AI硬件过剩",
