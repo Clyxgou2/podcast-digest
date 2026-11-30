@@ -22,6 +22,28 @@
   "id": "9688642"
  },
  {
+  "addedAt": "2026-11-30T23:46:29Z",
+  "durationMin": 126,
+  "lang": "zh",
+  "lines": [
+   "节目指出当代中国社会正经历压缩性现代化带来的多重时间进程错位，乡土伦理与过度竞争的剧烈碰撞导致了深层的意义贫困与低生育率难题。",
+   "嘉宾认为平台经济已演变为创作者沦为佃户的云端封建主义，初次分配机制的失效亟需通过技术税支持的全民基本收入等原生治理模式来弥补。",
+   "在AI降低执行门槛的时代，稀缺资源已从单纯效率转向对真实世界的感知力及价值判断力，大学教育则需警惕以目标置换目的的陷阱。"
+  ],
+  "podcast": "面基",
+  "publishTime": 1796031000,
+  "seq": 9688766,
+  "status": "summarized",
+  "tags": [
+   "china",
+   "society-work",
+   "ai-agents"
+  ],
+  "title": "九位社会学家问诊当下：乡土在身后，智能在眼前",
+  "url": "https://app.podwise.ai/dashboard/episodes/9688766",
+  "id": "9688766"
+ },
+ {
   "addedAt": "2026-11-30T11:46:25Z",
   "durationMin": 56,
   "hook": "→ 观点卡：中美科技脱钩与AI硬件过剩",
@@ -68,6 +90,55 @@
   "title": "CalPERS $250 Billion Private Equity Turnaround – Anton Orlich (EP.530)",
   "url": "https://app.podwise.ai/dashboard/episodes/9688168",
   "id": "9688168"
+ },
+ {
+  "addedAt": "2026-11-30T23:46:28Z",
+  "durationMin": 46,
+  "hook": "→ 观点卡：半导体出口管制与地缘政治博弈",
+  "lang": "en",
+  "lines": [
+   "The podcast notes that the recent ousting and reinstatement of NVIDIA's CEO reflects deep divisions within the U.S. government over semiconductor export controls.",
+   "The host points out that a rapid succession of software and financial sector outages indicates AI-driven cyberattack capabilities are outpacing current defensive measures.",
+   "The speaker argues that China maintains crucial leverage in the global semiconductor supply chain through its control of essential upstream components and minerals.",
+   "The conversation highlights how reliance on private-sector entities for frontier AI mirrors historical concerns over the privatization of transformative weapon systems."
+  ],
+  "podcast": "Hidden Forces",
+  "publishTime": 1796025600,
+  "seq": 9686430,
+  "status": "summarized",
+  "tags": [
+   "geopolitics-trade",
+   "cybersecurity",
+   "semiconductors",
+   "ai-labs"
+  ],
+  "title": "How to Manage Our State of Insecurity and Upheaval | Chase Taylor",
+  "url": "https://app.podwise.ai/dashboard/episodes/9686430",
+  "id": "9686430"
+ },
+ {
+  "addedAt": "2026-11-30T23:46:26Z",
+  "durationMin": 197,
+  "hook": "→ 观点卡：前沿AI实验室与数学研究的范式演变",
+  "lang": "zh",
+  "lines": [
+   "菲尔兹奖得主邓煜在访谈中指出，数学因其高度形式化和明确的正误标准，已成为AI攻克研究级难题最理想的实验场。",
+   "嘉宾认为，纯人类数学家的时代正在终结，未来的核心范式将转向人机协作，而人类的价值在于定义问题、指引方向并提供现实意义。",
+   "邓煜批评部分AI公司在发布科学进展时缺乏透明度、缺少“思维链”，并呼吁数学界建立开源模型以防止学术成果被商业垄断。",
+   "他强调，破解神经网络的“黑箱”原理即寻找“AI的数学”，是保障AI可控性与安全性的前提，也是数学家参与AI浪潮的关键切入点。"
+  ],
+  "podcast": "张小珺Jùn｜商业访谈录",
+  "publishTime": 1795996800,
+  "seq": 9689447,
+  "status": "summarized",
+  "tags": [
+   "ai-labs",
+   "ai-infra",
+   "history"
+  ],
+  "title": "159. 对数学家邓煜的3小时访谈：你会是最后的“纯人类”菲尔兹奖得主吗？我想恐怕是的",
+  "url": "https://app.podwise.ai/dashboard/episodes/9689447",
+  "id": "9689447"
  },
  {
   "addedAt": "2026-11-29T14:46:24Z",
