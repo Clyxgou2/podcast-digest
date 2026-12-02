@@ -1,0 +1,22 @@
+{
+  "addedAt": "2026-12-02T23:46:36Z",
+  "durationMin": 57,
+  "lang": "en",
+  "lines": [
+    "The hosts argue that recent theoretical AI breakthroughs in cryptography, such as attacks on lattices, rely on non-existent quantum computing power and remain largely impractical.",
+    "The podcast highlights that the primary risk during a cryptographic transition is not the mathematical break itself, but potential infrastructure failures caused by botched or uncoordinated software updates.",
+    "Hardware components like tamper-proof chips represent the most severe bottleneck to crypto agility because they cannot be updated without physical intervention.",
+    "To mitigate the 'harvest now, decrypt later' threat, the speakers recommend adopting defense-in-depth strategies through hybrid cryptographic schemes that combine multiple independent algorithms."
+  ],
+  "podcast": "The a16z Show",
+  "publishTime": 1796238145,
+  "seq": 9703764,
+  "status": "summarized",
+  "tags": [
+    "ai-labs",
+    "cybersecurity",
+    "ai-infra"
+  ],
+  "title": "Is AI Breaking Cryptography? What the Latest Results Actually Mean | a16z Frontier",
+  "url": "https://app.podwise.ai/dashboard/episodes/9703764"
+}
