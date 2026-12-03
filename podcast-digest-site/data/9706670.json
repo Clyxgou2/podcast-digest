@@ -1,0 +1,23 @@
+{
+  "addedAt": "2026-12-03T11:46:29Z",
+  "durationMin": 62,
+  "hook": "→ 观点卡：AI 资本开支与物理世界基础设施瓶颈",
+  "lang": "en",
+  "lines": [
+    "Ezra Klein argues on Odd Lots that the rapid advancement of AI creates a stark dissonance, as digital capabilities soar while physical-world progress remains stalled by regulatory, legal, and procedural bottlenecks.",
+    "He notes that AI has yet to generate broad real-world productivity increases because most economic and structural challenges require complex physical-world coordination rather than mere digital intelligence.",
+    "The host and guest discuss how procedural veto points, such as environmental reviews, are weaponized to stall essential infrastructure and housing projects, rendering the physical world increasingly difficult to improve.",
+    "Klein suggests that true societal progress requires shifting focus from unbridled frontier model development toward auditing safety and systematically deconstructing physical-world barriers."
+  ],
+  "podcast": "Odd Lots",
+  "publishTime": 1796288400,
+  "seq": 9706670,
+  "status": "summarized",
+  "tags": [
+    "ai-infra",
+    "ai-labs",
+    "macro"
+  ],
+  "title": "Ezra Klein on Bottlenecks and the AI Boom",
+  "url": "https://app.podwise.ai/dashboard/episodes/9706670"
+}
