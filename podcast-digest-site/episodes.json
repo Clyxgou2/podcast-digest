@@ -1,5 +1,53 @@
 [
  {
+  "addedAt": "2026-12-03T02:46:27Z",
+  "durationMin": 105,
+  "hook": "→ 观点卡：Anthropic 上市、治理结构与推理算力成本",
+  "lang": "en",
+  "lines": [
+   "Guests Daniel Mahncke and Shawn O’Malley analyze Anthropic’s public market debut, noting that its enterprise-first strategy has driven rapid revenue growth through cloud partnerships with Amazon, Google, and Microsoft.",
+   "The hosts highlight a key structural risk in Anthropic's Public Benefit Corporation governance, where the legal obligation to prioritize long-term safety can legally supersede short-term shareholder returns.",
+   "The discussion points out that the AI competitive moat is shifting from raw models to software 'harnesses' that integrate AI into automated business workflows, offering much higher stickiness.",
+   "Financial analysis reveals that reported net losses are heavily distorted by non-cash accounting charges, masking an underlying business showing strong operating leverage and positive cash flow."
+  ],
+  "podcast": "The Investor's Podcast (We Study Billionaires)  - The Investor’s Podcast Network",
+  "publishTime": 1796259600,
+  "seq": 9705104,
+  "status": "summarized",
+  "tags": [
+   "ai-labs",
+   "ai-capex",
+   "equity-research"
+  ],
+  "title": "TIP866: Anthropic Stock: Is the Future of AI worth Trillions? w/ Daniel Mahncke & Shawn O’Malley",
+  "url": "https://app.podwise.ai/dashboard/episodes/9705104",
+  "id": "9705104"
+ },
+ {
+  "addedAt": "2026-12-03T02:46:25Z",
+  "durationMin": 34,
+  "hook": "→ 观点卡：Nvidia出口管制与中美算力博弈",
+  "lang": "en",
+  "lines": [
+   "Jensen Huang's recent congressional testimony marks the beginning of an extended investigation into Nvidia's export compliance and its intersection with U.S.-China tech competition.",
+   "Global security analyst Josh Rogin notes that scrutiny focuses on whether Nvidia chips routed through third-party data centers in regions like Malaysia are being used to bypass U.S. export controls.",
+   "Rogin argues that Chinese state-sponsored cyber operations targeting U.S. infrastructure have elevated AI chip access from a trade dispute to an urgent national security issue.",
+   "Congress is poised to pass stricter regulations, driven by evidence of regulatory enforcement gaps and an estimated 80 billion dollars in total chip sales now under federal scrutiny."
+  ],
+  "podcast": "Big Technology Podcast",
+  "publishTime": 1796254260,
+  "seq": 9704912,
+  "status": "summarized",
+  "tags": [
+   "geopolitics-trade",
+   "semiconductors",
+   "regulation"
+  ],
+  "title": "Jensen Huang Goes To Washington — With Josh Rogin",
+  "url": "https://app.podwise.ai/dashboard/episodes/9704912",
+  "id": "9704912"
+ },
+ {
   "addedAt": "2026-12-02T23:46:36Z",
   "durationMin": 57,
   "lang": "en",
