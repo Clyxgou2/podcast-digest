@@ -1,0 +1,23 @@
+{
+  "addedAt": "2026-12-03T02:46:27Z",
+  "durationMin": 105,
+  "hook": "→ 观点卡：Anthropic 上市、治理结构与推理算力成本",
+  "lang": "en",
+  "lines": [
+    "Guests Daniel Mahncke and Shawn O’Malley analyze Anthropic’s public market debut, noting that its enterprise-first strategy has driven rapid revenue growth through cloud partnerships with Amazon, Google, and Microsoft.",
+    "The hosts highlight a key structural risk in Anthropic's Public Benefit Corporation governance, where the legal obligation to prioritize long-term safety can legally supersede short-term shareholder returns.",
+    "The discussion points out that the AI competitive moat is shifting from raw models to software 'harnesses' that integrate AI into automated business workflows, offering much higher stickiness.",
+    "Financial analysis reveals that reported net losses are heavily distorted by non-cash accounting charges, masking an underlying business showing strong operating leverage and positive cash flow."
+  ],
+  "podcast": "The Investor's Podcast (We Study Billionaires)  - The Investor’s Podcast Network",
+  "publishTime": 1796259600,
+  "seq": 9705104,
+  "status": "summarized",
+  "tags": [
+    "ai-labs",
+    "ai-capex",
+    "equity-research"
+  ],
+  "title": "TIP866: Anthropic Stock: Is the Future of AI worth Trillions? w/ Daniel Mahncke & Shawn O’Malley",
+  "url": "https://app.podwise.ai/dashboard/episodes/9705104"
+}
