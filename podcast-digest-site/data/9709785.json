@@ -1,0 +1,21 @@
+{
+  "addedAt": "2026-12-03T23:46:35Z",
+  "durationMin": 51,
+  "lang": "en",
+  "lines": [
+    "Max Spero, CEO of Pangram, argues that AI detection tools must achieve a false positive rate of 1 in 10,000 to earn user trust and prevent widespread product failure in sensitive domains like education and professional writing.",
+    "The guest highlights a non-consensus view that advanced AI models actually develop more distinctive stylistic signatures and phrase patterns, making them increasingly identifiable rather than harder to detect.",
+    "He defines 'slop' as low-effort synthetic content that externalizes the cognitive burden of synthesis onto the recipient, noting that outsourcing writing to AI limits critical thinking and personal expression.",
+    "The discussion notes that training detection models on broad internet text distributions significantly outperforms narrow datasets, though maintaining data integrity requires strict temporal splits to avoid synthetic contamination."
+  ],
+  "podcast": "The a16z Show",
+  "publishTime": 1796310000,
+  "seq": 9709785,
+  "status": "summarized",
+  "tags": [
+    "ai-labs",
+    "enterprise-ai"
+  ],
+  "title": "Why It Still Matters to Know What’s AI | Pangram’s Max Spero",
+  "url": "https://app.podwise.ai/dashboard/episodes/9709785"
+}

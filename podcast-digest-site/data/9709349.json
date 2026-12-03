@@ -1,0 +1,24 @@
+{
+  "addedAt": "2026-12-03T23:46:30Z",
+  "durationMin": 106,
+  "hook": "→ 观点卡：AI基础设施与模块化数据中心供应链",
+  "lang": "en",
+  "lines": [
+    "Michael Dell argues that true AI productivity gains require completely re-architecting business processes and deploying autonomous agents rather than simply handing out generative tools.",
+    "The host and Michael Dell note that systematic AI integration and process simplification helped triple revenue per employee over a three-year window.",
+    "Dell explains that modular, containerized data centers reduce physical infrastructure deployment timelines from 18 to 6 months by treating power and compute pods as standardized, plug-and-play components.",
+    "Dell points out that maintaining generational supplier relationships during market downturns establishes an insurmountable cost and reliability moat during rapid demand surges."
+  ],
+  "podcast": "Invest Like the Best with Patrick O'Shaughnessy",
+  "publishTime": 1796302800,
+  "seq": 9709349,
+  "status": "summarized",
+  "tags": [
+    "ai-infra",
+    "ai-capex",
+    "management-org",
+    "history"
+  ],
+  "title": "Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]",
+  "url": "https://app.podwise.ai/dashboard/episodes/9709349"
+}
