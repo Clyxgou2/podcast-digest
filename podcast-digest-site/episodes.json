@@ -1,5 +1,29 @@
 [
  {
+  "addedAt": "2026-12-04T05:46:26Z",
+  "durationMin": 9,
+  "hook": "→ 观点卡：前沿AI实验室与AGI发展史叙事",
+  "lang": "en",
+  "lines": [
+   "The host notes that transitioning from confrontational interrogation to structured conversation management with open-ended questions significantly enhances the quality of professional and interpersonal interactions.",
+   "Data cited in the episode indicates that nearly 45 percent of men between 18 and 25 have never approached a woman in person, driven by the erosion of in-person social environments.",
+   "Sebastian Mallaby’s work on Demis Hassabis and the development of AGI was recognized as the Financial Times Book of the Year, highlighting the literary reflection of ongoing technological shifts.",
+   "The host emphasizes that maintaining direct, high-frequency human engagement with corporations remains a critical competitive advantage for investment firms in a digitized market."
+  ],
+  "podcast": "In Good Company with Nicolai Tangen",
+  "publishTime": 1796357400,
+  "seq": 9717832,
+  "status": "summarized",
+  "tags": [
+   "ai-labs",
+   "history",
+   "society-work"
+  ],
+  "title": "Friday Wrap-Up: The Art of Asking Better Questions and the Best Books of the Year",
+  "url": "https://app.podwise.ai/dashboard/episodes/9717832",
+  "id": "9717832"
+ },
+ {
   "addedAt": "2026-12-03T23:46:35Z",
   "durationMin": 51,
   "lang": "en",
