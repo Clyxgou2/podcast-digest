@@ -1,5 +1,29 @@
 [
  {
+  "addedAt": "2026-12-04T11:46:27Z",
+  "durationMin": 54,
+  "hook": "→ 观点卡：AI创意生成与订阅制留存策略",
+  "lang": "en",
+  "lines": [
+   "Electronic Arts co-founder Bing Gordon argues that gamification operates as a powerful synthetic motivation system driven by immediate feedback loops, ranking second only to religion in shaping human behavior.",
+   "Gordon notes that the transition to subscription models shifts the burden of proof from caveat emptor to caveat vendor, requiring continuous engagement and demonstrated value to ensure customer retention.",
+   "The episode highlights that generative AI serves as a creative force multiplier capable of increasing output per human by tenfold through rapid iteration, though it risks eroding perceived value if used to replace genuine human intent.",
+   "Gordon emphasizes that AI agents will continuously exploit system edge conditions, requiring companies to implement social and incentive-based governance frameworks rather than relying strictly on technical constraints."
+  ],
+  "podcast": "Odd Lots",
+  "publishTime": 1796374800,
+  "seq": 9718966,
+  "status": "summarized",
+  "tags": [
+   "saas",
+   "enterprise-ai",
+   "product-design"
+  ],
+  "title": "Bing Gordon on the Gamification of Everything",
+  "url": "https://app.podwise.ai/dashboard/episodes/9718966",
+  "id": "9718966"
+ },
+ {
   "addedAt": "2026-12-04T05:46:26Z",
   "durationMin": 9,
   "hook": "→ 观点卡：前沿AI实验室与AGI发展史叙事",
