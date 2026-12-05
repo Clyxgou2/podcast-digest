@@ -1,0 +1,23 @@
+{
+  "addedAt": "2026-12-05T05:46:26Z",
+  "durationMin": 64,
+  "hook": "→ 观点卡：OpenAI 算力承诺与收入增速错配",
+  "lang": "en",
+  "lines": [
+    "OpenAI is experiencing a significant deceleration in revenue growth as the market shifts toward model commoditization and fierce competition from open-weight alternatives.",
+    "A critical duration mismatch exists between OpenAI's $750 billion compute commitments and its current revenue trajectory, creating substantial pressure ahead of any public listing.",
+    "The podcast notes that annualized run rate metrics have been undermined by practices such as projecting annual figures from single-day sales spikes.",
+    "Experts warn that advancing AI capabilities pose urgent threats to digital encryption, necessitating widespread security upgrades for critical infrastructure."
+  ],
+  "podcast": "Big Technology Podcast",
+  "publishTime": 1796435040,
+  "seq": 9729020,
+  "status": "summarized",
+  "tags": [
+    "ai-labs",
+    "ai-infra",
+    "cybersecurity"
+  ],
+  "title": "Is OpenAI Stuck?, Jensen's Washington Disaster, AI Cybersecurity Madness",
+  "url": "https://app.podwise.ai/dashboard/episodes/9729020"
+}
