@@ -1,0 +1,22 @@
+{
+  "addedAt": "2026-12-05T14:46:28Z",
+  "durationMin": 14,
+  "hook": "→ 观点卡：AI 模型评估范式与大模型能力基准变迁",
+  "lang": "en",
+  "lines": [
+    "The host and guest Anastasios Angelopoulos note that static AI benchmarks are becoming obsolete, driving the industry toward crowdsourced, real-world preference platforms like Arena.",
+    "Angelopoulos explains that their business flywheel relies on providing free public access to multiple models, generating high-value user preference data that frontier AI labs pay for prior to deployment.",
+    "The discussion highlights a major architectural shift toward long-running background agents, where most token spend will occur via machine-to-machine communication rather than direct user chat.",
+    "Angelopoulos argues that staying competitive at the AI frontier requires predicting future model capabilities months in advance, as evaluating current performance is inherently reactive."
+  ],
+  "podcast": "The a16z Show",
+  "publishTime": 1796468400,
+  "seq": 9732982,
+  "status": "summarized",
+  "tags": [
+    "ai-labs",
+    "ai-infra"
+  ],
+  "title": "Who Decides Which AI Model Is Best? | Arena",
+  "url": "https://app.podwise.ai/dashboard/episodes/9732982"
+}
