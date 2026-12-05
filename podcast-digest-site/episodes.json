@@ -1,5 +1,28 @@
 [
  {
+  "addedAt": "2026-12-05T14:46:28Z",
+  "durationMin": 14,
+  "hook": "→ 观点卡：AI 模型评估范式与大模型能力基准变迁",
+  "lang": "en",
+  "lines": [
+   "The host and guest Anastasios Angelopoulos note that static AI benchmarks are becoming obsolete, driving the industry toward crowdsourced, real-world preference platforms like Arena.",
+   "Angelopoulos explains that their business flywheel relies on providing free public access to multiple models, generating high-value user preference data that frontier AI labs pay for prior to deployment.",
+   "The discussion highlights a major architectural shift toward long-running background agents, where most token spend will occur via machine-to-machine communication rather than direct user chat.",
+   "Angelopoulos argues that staying competitive at the AI frontier requires predicting future model capabilities months in advance, as evaluating current performance is inherently reactive."
+  ],
+  "podcast": "The a16z Show",
+  "publishTime": 1796468400,
+  "seq": 9732982,
+  "status": "summarized",
+  "tags": [
+   "ai-labs",
+   "ai-infra"
+  ],
+  "title": "Who Decides Which AI Model Is Best? | Arena",
+  "url": "https://app.podwise.ai/dashboard/episodes/9732982",
+  "id": "9732982"
+ },
+ {
   "addedAt": "2026-12-05T05:46:26Z",
   "durationMin": 64,
   "hook": "→ 观点卡：OpenAI 算力承诺与收入增速错配",
@@ -22,6 +45,30 @@
   "title": "Is OpenAI Stuck?, Jensen's Washington Disaster, AI Cybersecurity Madness",
   "url": "https://app.podwise.ai/dashboard/episodes/9729020",
   "id": "9729020"
+ },
+ {
+  "addedAt": "2026-12-05T14:46:26Z",
+  "durationMin": 86,
+  "hook": "→ 观点卡：AI 突破对现代加密标准与基础设施的系统性冲击",
+  "lang": "en",
+  "lines": [
+   "The hosts analyze the rapid advancement of AI-driven mathematical breakthroughs, noting that these developments could soon crack modern encryption standards and force a paradigm shift toward a post-encryption society.",
+   "The panel debates the existential race for superintelligence, emphasizing that the failure to rapidly build out domestic data center infrastructure represents a critical strategic vulnerability for national technological leadership.",
+   "The discussion highlights that AI is fundamentally accelerating mathematical discovery and algorithmic efficiency, potentially moving the global landscape toward a P=NP reality that makes previously intractable problems solvable."
+  ],
+  "podcast": "All-In Podcast",
+  "publishTime": 1796431083,
+  "seq": 9733061,
+  "status": "summarized",
+  "tags": [
+   "ai-infra",
+   "ai-labs",
+   "cybersecurity",
+   "macro"
+  ],
+  "title": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
+  "url": "https://app.podwise.ai/dashboard/episodes/9733061",
+  "id": "9733061"
  },
  {
   "addedAt": "2026-12-04T23:46:25Z",
