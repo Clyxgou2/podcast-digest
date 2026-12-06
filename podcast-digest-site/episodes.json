@@ -1,5 +1,27 @@
 [
  {
+  "addedAt": "2026-12-06T02:46:24Z",
+  "durationMin": 80,
+  "lang": "en",
+  "lines": [
+   "The guest argues that successful investing depends primarily on self-awareness and aligning strategies with personal temperament rather than technical portfolio construction.",
+   "The host and guest note that behavioral biases like over-optimism and impatience lead to poor capital allocation, requiring structural guardrails such as checklists to introduce friction.",
+   "The discussion highlights that organizational culture is defined by performance during unglamorous, routine work rather than high-profile milestones.",
+   "The guest suggests that maintaining a conservative personal lifestyle acts as a crucial financial hedge to prevent panic-selling during extreme market volatility."
+  ],
+  "podcast": "The Investor's Podcast (We Study Billionaires)  - The Investor’s Podcast Network",
+  "publishTime": 1796518800,
+  "seq": 9754229,
+  "status": "summarized",
+  "tags": [
+   "management-org",
+   "equity-research"
+  ],
+  "title": "TIP867: Are You the Biggest Risk in Your Portfolio? w/ David Fagan",
+  "url": "https://app.podwise.ai/dashboard/episodes/9754229",
+  "id": "9754229"
+ },
+ {
   "addedAt": "2026-12-05T14:46:28Z",
   "durationMin": 14,
   "hook": "→ 观点卡：AI 模型评估范式与大模型能力基准变迁",
