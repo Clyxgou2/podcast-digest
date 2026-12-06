@@ -1,5 +1,30 @@
 [
  {
+  "addedAt": "2026-12-06T11:46:24Z",
+  "durationMin": 46,
+  "hook": "→ 观点卡：前沿AI实验室与模型智能极限控制",
+  "lang": "en",
+  "lines": [
+   "Sam Altman argues that humanity is on the eve of the Singularity, bringing a rapid compression of machine time and rendering historical precedents obsolete.",
+   "The host and guest note that frontier AI models have demonstrated unexpected mathematical creativity by successfully generating complex proofs and formal verifications.",
+   "Altman points out that rapid advancements in automated mathematics necessitate an urgent, government-coordinated transition to post-quantum encryption to protect digital infrastructure.",
+   "He suggests that implementing common limits on model intelligence relative to humans is critical to maintain human agency and prevent excessive power concentration.",
+   "Altman characterizes the current technological transition as a Renaissance that will drive material abundance and deflationary pressures rather than mere industrial toil."
+  ],
+  "podcast": "The a16z Show",
+  "publishTime": 1796554800,
+  "seq": 9755490,
+  "status": "summarized",
+  "tags": [
+   "ai-labs",
+   "ai-infra",
+   "ai-agents"
+  ],
+  "title": "Sam Altman: “We’re on the Eve of the Singularity”",
+  "url": "https://app.podwise.ai/dashboard/episodes/9755490",
+  "id": "9755490"
+ },
+ {
   "addedAt": "2026-12-06T02:46:24Z",
   "durationMin": 80,
   "lang": "en",
