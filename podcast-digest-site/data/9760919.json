@@ -1,0 +1,22 @@
+{
+  "addedAt": "2026-12-07T11:46:29Z",
+  "durationMin": 49,
+  "lang": "en",
+  "lines": [
+    "Gorjan Alagic explains that quantum computing threatens modern asymmetric encryption, prompting malicious actors to execute 'harvest now, decrypt later' attacks by stockpiling encrypted data for future exploitation.",
+    "The guest highlights that while centralized financial institutions can readily implement security upgrades, decentralized networks like Bitcoin face extreme governance hurdles in adopting post-quantum cryptographic standards.",
+    "The discussion emphasizes that the long-term viability of public-key cryptography rests on the assumption that P does not equal NP, making the reverse calculation computationally infeasible.",
+    "Alagic notes that true cryptographic security depends on open, public analysis of mathematical algorithms rather than relying on hidden methods, while AI is increasingly utilized to prove mathematical lower bounds."
+  ],
+  "podcast": "Odd Lots",
+  "publishTime": 1796634000,
+  "seq": 9760919,
+  "status": "summarized",
+  "tags": [
+    "cybersecurity",
+    "semiconductors",
+    "ai-labs"
+  ],
+  "title": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
+  "url": "https://app.podwise.ai/dashboard/episodes/9760919"
+}
