@@ -1,0 +1,23 @@
+{
+  "addedAt": "2026-12-07T23:46:31Z",
+  "durationMin": 53,
+  "hook": "→ 观点卡：AI原生硬件与多模态交互对传统终端生态的冲击",
+  "lang": "en",
+  "lines": [
+    "The host notes that Meta's new hardware strategy aims to shift the computing paradigm away from smartphones toward voice-first, AI-native wearable devices.",
+    "The discussion highlights that Google has successfully re-entered the frontier model race, aggressively integrating AI into its core search despite potential risks to traditional click-based advertising revenue.",
+    "It is argued that future computing architectures will rely heavily on AI agents to manage complex tasks, effectively reducing the need for traditional app-based interfaces.",
+    "The collapse of the proposed Tesla and SpaceX merger demonstrates the severe structural and valuation hurdles involved in combining a volatile automotive business with a high-growth aerospace and AI entity under unified leadership."
+  ],
+  "podcast": "Big Technology Podcast",
+  "publishTime": 1796674860,
+  "seq": 9768579,
+  "status": "summarized",
+  "tags": [
+    "ai-labs",
+    "ai-infra",
+    "consumer"
+  ],
+  "title": "Can Muse Replace The iPhone?, Google’s Back (Again), Tesla & SpaceX Fall Out",
+  "url": "https://app.podwise.ai/dashboard/episodes/9768579"
+}
