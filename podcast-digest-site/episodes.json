@@ -1,5 +1,29 @@
 [
  {
+  "addedAt": "2026-12-07T23:46:31Z",
+  "durationMin": 53,
+  "hook": "→ 观点卡：AI原生硬件与多模态交互对传统终端生态的冲击",
+  "lang": "en",
+  "lines": [
+   "The host notes that Meta's new hardware strategy aims to shift the computing paradigm away from smartphones toward voice-first, AI-native wearable devices.",
+   "The discussion highlights that Google has successfully re-entered the frontier model race, aggressively integrating AI into its core search despite potential risks to traditional click-based advertising revenue.",
+   "It is argued that future computing architectures will rely heavily on AI agents to manage complex tasks, effectively reducing the need for traditional app-based interfaces.",
+   "The collapse of the proposed Tesla and SpaceX merger demonstrates the severe structural and valuation hurdles involved in combining a volatile automotive business with a high-growth aerospace and AI entity under unified leadership."
+  ],
+  "podcast": "Big Technology Podcast",
+  "publishTime": 1796674860,
+  "seq": 9768579,
+  "status": "summarized",
+  "tags": [
+   "ai-labs",
+   "ai-infra",
+   "consumer"
+  ],
+  "title": "Can Muse Replace The iPhone?, Google’s Back (Again), Tesla & SpaceX Fall Out",
+  "url": "https://app.podwise.ai/dashboard/episodes/9768579",
+  "id": "9768579"
+ },
+ {
   "addedAt": "2026-12-07T14:46:28Z",
   "durationMin": 23,
   "hook": "→ 观点卡：企业级AI落地瓶颈与Agent商业化",
@@ -22,6 +46,28 @@
   "title": "Databricks CEO Ali Ghodsi: “AI Kind of Manages Me”",
   "url": "https://app.podwise.ai/dashboard/episodes/9762619",
   "id": "9762619"
+ },
+ {
+  "addedAt": "2026-12-07T23:46:29Z",
+  "durationMin": 94,
+  "lang": "zh",
+  "lines": [
+   "社会学家赵鼎新在节目中指出，AI时代的高效Prompting本质上是构建上下文地图，通过输入详细背景与逻辑约束来防止AI输出平庸内容。",
+   "嘉宾认为知识是社会建构的产物，理解其背后的时代背景与意识形态局限，才能彻底摆脱对大师与既定理论的盲目膜拜。",
+   "节目借用生物学R/K策略阐释生存与投资逻辑，认为在易变环境中应采取机会主义与快速迭代的R策略以实现适应性生存。",
+   "赵鼎新主张以“积极的虚无主义”对待人生与创新，将生命视为一场游戏，从而在极高不确定性中保持纯粹的智识探索。"
+  ],
+  "podcast": "面基",
+  "publishTime": 1796635800,
+  "seq": 9761526,
+  "status": "summarized",
+  "tags": [
+   "ai-agents",
+   "society-work"
+  ],
+  "title": "确定的未来约等于死亡，玩得要嗨！我的朋友",
+  "url": "https://app.podwise.ai/dashboard/episodes/9761526",
+  "id": "9761526"
  },
  {
   "addedAt": "2026-12-07T11:46:28Z",
