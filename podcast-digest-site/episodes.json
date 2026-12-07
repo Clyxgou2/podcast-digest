@@ -1,5 +1,29 @@
 [
  {
+  "addedAt": "2026-12-07T14:46:28Z",
+  "durationMin": 23,
+  "hook": "→ 观点卡：企业级AI落地瓶颈与Agent商业化",
+  "lang": "en",
+  "lines": [
+   "Databricks CEO Ali Ghodsi notes that the primary bottleneck for enterprise AI is a lack of integrated institutional context rather than model intelligence itself.",
+   "The guest highlights that traditional enterprises face a 5 to 10 year transition period for full AI modernization due to legacy data silos and regulatory constraints.",
+   "He argues that white-collar work is shifting toward a manager-of-agents model, where humans delegate high-level objectives and steer AI intelligence.",
+   "The conversation points out that recursive self-improvement remains overhyped, while incremental productivity gains from agentic workflows are currently underappreciated."
+  ],
+  "podcast": "The a16z Show",
+  "publishTime": 1796642154,
+  "seq": 9762619,
+  "status": "summarized",
+  "tags": [
+   "enterprise-ai",
+   "ai-agents",
+   "saas"
+  ],
+  "title": "Databricks CEO Ali Ghodsi: “AI Kind of Manages Me”",
+  "url": "https://app.podwise.ai/dashboard/episodes/9762619",
+  "id": "9762619"
+ },
+ {
   "addedAt": "2026-12-07T11:46:28Z",
   "durationMin": 60,
   "hook": "→ 观点卡：数据中心电力瓶颈与电网约束",
