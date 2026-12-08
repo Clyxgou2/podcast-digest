@@ -1,5 +1,28 @@
 [
  {
+  "addedAt": "2026-12-08T14:46:29Z",
+  "durationMin": 23,
+  "lang": "en",
+  "lines": [
+   "Jeffrey Katzenberg argues that Hollywood's resistance to generative AI stems from naivety rather than malice, comparing the current technological shift to the historical transition from hand-drawn animation to CGI.",
+   "AI is projected to democratize high-end animated features by drastically lowering production costs from the current $150-250 million range, enabling a higher volume and broader diversity of stories.",
+   "The veteran film executive notes that prompt-based short clips are fundamentally distinct from complex long-form storytelling, as current AI models still lack a true grasp of narrative structure.",
+   "Katzenberg stresses that the long-term success of AI in entertainment hinges entirely on the tech sector establishing robust, equitable frameworks for intellectual property consent and compensation."
+  ],
+  "podcast": "The a16z Show",
+  "publishTime": 1796727600,
+  "seq": 9772135,
+  "status": "summarized",
+  "tags": [
+   "ai-labs",
+   "consumer",
+   "management-org"
+  ],
+  "title": "AI Is Hollywood’s Next Pixar Moment | Jeffrey Katzenberg",
+  "url": "https://app.podwise.ai/dashboard/episodes/9772135",
+  "id": "9772135"
+ },
+ {
   "addedAt": "2026-12-07T23:46:31Z",
   "durationMin": 53,
   "hook": "→ 观点卡：AI原生硬件与多模态交互对传统终端生态的冲击",
