@@ -1,5 +1,27 @@
 [
  {
+  "addedAt": "2026-12-09T11:46:25Z",
+  "durationMin": 43,
+  "lang": "en",
+  "lines": [
+   "The podcast analyzes the geopolitical and congressional implications of the recent Jensen Huang hearings, highlighting a rare moment of bipartisan scrutiny toward big tech and national security.",
+   "The hosts discuss how tech infrastructure and semiconductor giants like Nvidia are increasingly caught in the crosshairs of aggressive legislative oversight and potential Defense Department alignment.",
+   "The discussion notes that public congressional hearings have become largely performative for social media, while substantive investigations continue to occur behind closed doors."
+  ],
+  "podcast": "Odd Lots",
+  "publishTime": 1796806800,
+  "seq": 9779988,
+  "status": "summarized",
+  "tags": [
+   "semiconductors",
+   "geopolitics-trade",
+   "us-politics"
+  ],
+  "title": "The 'Humongous' Ramifications of the Jensen Huang Hearings in DC",
+  "url": "https://app.podwise.ai/dashboard/episodes/9779988",
+  "id": "9779988"
+ },
+ {
   "addedAt": "2026-12-09T05:46:25Z",
   "durationMin": 30,
   "lang": "en",
