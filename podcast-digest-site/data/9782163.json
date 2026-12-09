@@ -1,0 +1,23 @@
+{
+  "addedAt": "2026-12-09T23:46:24Z",
+  "durationMin": 54,
+  "hook": "→ 观点卡：AI资本开支与云计算基础设施迁移",
+  "lang": "en",
+  "lines": [
+    "AWS CEO highlights that AWS recently launched Ergo, a 1.1 trillion parameter model designed for coding and agentic tasks, providing a critical U.S.-based open-weights alternative.",
+    "The episode notes that AI workloads create a powerful cloud-native flywheel, accelerating the migration of legacy systems to modern cloud architectures to ensure centralized data accessibility for agents.",
+    "The host and guest discuss how AI-assisted compilation tools have eroded traditional software moats, reducing the time required to port models to alternative hardware from months to mere days.",
+    "The discussion underscores that the current AI expansion is a capital-intensive race requiring heavy upfront investments ahead of realized revenue to secure essential infrastructure."
+  ],
+  "podcast": "Big Technology Podcast",
+  "publishTime": 1796831160,
+  "seq": 9782163,
+  "status": "summarized",
+  "tags": [
+    "ai-infra",
+    "ai-labs",
+    "saas"
+  ],
+  "title": "AWS CEO: Open-Source AI Debate, Competing With Nvidia, AI Boom's Sustainability",
+  "url": "https://app.podwise.ai/dashboard/episodes/9782163"
+}

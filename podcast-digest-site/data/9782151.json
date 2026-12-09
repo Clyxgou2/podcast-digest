@@ -1,0 +1,23 @@
+{
+  "addedAt": "2026-12-09T23:46:29Z",
+  "durationMin": 43,
+  "hook": "→ 覆盖相关(工业与制造)：美国国防供应链重构与硬件技术栈",
+  "lang": "en",
+  "lines": [
+    "The guest argues that American manufacturing bottlenecks are better solved by re-engineering legacy components for producibility rather than simply expanding factory capacity.",
+    "Solving physical manufacturing challenges requires owning the entire engineering and fabrication stack, as software alone cannot overcome the constraints of legacy hardware.",
+    "The host and guest note that a cultural shift away from hands-on engineering has left modern designers lacking the practical experience needed to build and iterate on physical hardware.",
+    "Acquiring existing factories provides a strategic entry point into regulated aerospace and defense markets by offering immediate access to established qualifications and operational expertise."
+  ],
+  "podcast": "The a16z Show",
+  "publishTime": 1796832000,
+  "seq": 9782151,
+  "status": "summarized",
+  "tags": [
+    "industrials",
+    "geopolitics-trade",
+    "management-org"
+  ],
+  "title": "The Parts Bottlenecking American Manufacturing | Amca",
+  "url": "https://app.podwise.ai/dashboard/episodes/9782151"
+}
