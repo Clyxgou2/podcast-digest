@@ -1,5 +1,30 @@
 [
  {
+  "addedAt": "2026-12-10T14:46:25Z",
+  "durationMin": 94,
+  "hook": "→ 观点卡：前沿AI实验室与推理效率优化",
+  "lang": "en",
+  "lines": [
+   "Flapping Airplanes founders Ben and Asher Spector argue that extreme vertical integration and algorithmic efficiency, rather than raw compute scale, are the primary drivers for unlocking domains like robotics where internet-scale data is unavailable.",
+   "The hosts and guests highlight that current AI models require trillions of tokens compared to human learning efficiency of roughly 10 billion tokens, indicating that foundational algorithmic breakthroughs remain the core bottleneck.",
+   "The team achieves deep hardware-software co-design by utilizing 'megakernels' to eliminate traditional GPU boundaries, maximizing performance through the dynamic interleaving of compute-bound and memory-bound tasks.",
+   "The guests suggest that semiconductor efficiency gains will trigger the Jevons paradox, where lower costs ultimately unlock massive, previously inaccessible physical markets such as robotics."
+  ],
+  "podcast": "Invest Like the Best with Patrick O'Shaughnessy",
+  "publishTime": 1796907600,
+  "seq": 9864486,
+  "status": "summarized",
+  "tags": [
+   "ai-labs",
+   "ai-infra",
+   "semiconductors",
+   "robotics"
+  ],
+  "title": "Ben & Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans - [Invest Like the Best, EP.504]",
+  "url": "https://app.podwise.ai/dashboard/episodes/9864486",
+  "id": "9864486"
+ },
+ {
   "addedAt": "2026-12-10T11:46:28Z",
   "durationMin": 44,
   "hook": "→ 观点卡：AI数据中心对金属与硬件通胀的边际拉动",
