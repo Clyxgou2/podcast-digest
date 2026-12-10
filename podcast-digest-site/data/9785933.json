@@ -1,0 +1,21 @@
+{
+  "addedAt": "2026-12-10T11:46:28Z",
+  "durationMin": 44,
+  "hook": "→ 观点卡：AI数据中心对金属与硬件通胀的边际拉动",
+  "lang": "en",
+  "lines": [
+    "Chief US Economist Anna Wong explains that the Bloomberg Price Project utilizes high-frequency alternative data to track inflation in real time, offering greater transparency than official Bureau of Labor Statistics figures.",
+    "The host and guest note that the historical gap between core PCE and core CPI is largely driven by the computer software category, which carries a disproportionate 1.2% weight in PCE.",
+    "Wong argues that hedonic adjustments for quality improvements are difficult to replicate in private models due to subjective parameter estimates, while metal inflation is being amplified by the infrastructure demands of AI data centers."
+  ],
+  "podcast": "Odd Lots",
+  "publishTime": 1796893200,
+  "seq": 9785933,
+  "status": "summarized",
+  "tags": [
+    "macro",
+    "ai-infra"
+  ],
+  "title": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
+  "url": "https://app.podwise.ai/dashboard/episodes/9785933"
+}
