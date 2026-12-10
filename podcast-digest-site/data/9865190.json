@@ -1,0 +1,22 @@
+{
+  "addedAt": "2026-12-10T23:46:28Z",
+  "durationMin": 50,
+  "lang": "en",
+  "lines": [
+    "The 'zero-person biotech' paradigm aims to automate the entire drug discovery pipeline by using AI agents to replicate the tacit judgment of expert scientists, potentially shifting drug development from a labor-intensive process to a compute-driven function.",
+    "Tacit Labs CEO Nicole Fitzgerald argues that the next frontier in scientific AI is moving beyond isolated tasks like protein folding to managing long-horizon, multi-step research campaigns that integrate noisy, real-world experimental data.",
+    "By reducing the reliance on manual-heavy legacy infrastructure like contract research organizations, this agentic approach could significantly lower development costs and enable the pursuit of therapeutic areas previously deemed economically unviable, such as rare diseases.",
+    "Successful implementation requires a hybrid organizational structure that bridges the gap between frontier language model engineering and deep, hands-on drug development expertise to ensure scientific validity."
+  ],
+  "podcast": "The a16z Show",
+  "publishTime": 1796911500,
+  "seq": 9865190,
+  "status": "summarized",
+  "tags": [
+    "ai-agents",
+    "healthcare-pharma",
+    "management-org"
+  ],
+  "title": "The Zero-Person Biotech | Tacit Labs’ Nicole Fitzgerald",
+  "url": "https://app.podwise.ai/dashboard/episodes/9865190"
+}
