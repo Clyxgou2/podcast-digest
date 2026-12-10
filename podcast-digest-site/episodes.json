@@ -1,5 +1,28 @@
 [
  {
+  "addedAt": "2026-12-10T02:46:24Z",
+  "durationMin": 87,
+  "hook": "→ 观点卡：Nubank 商业模式、效率比与信贷风险",
+  "lang": "en",
+  "lines": [
+   "The hosts analyze Nubank, highlighting its evolution into a dominant Latin American financial institution with over 140 million customers despite stagnant stock performance over the past year.",
+   "Nubank achieves a remarkable efficiency ratio of 19% through its digital-first architecture, significantly outperforming the 60% traditional industry average.",
+   "Long-tenure users generate 30 times more revenue than the cost to serve them, driven by a gateway strategy of free credit cards and a high-trust ecosystem.",
+   "The company maintains a superior 31% return on equity with a conservative leverage of 6 dollars in assets per dollar of equity, contrasting with traditional banks' 10 to 12 dollars."
+  ],
+  "podcast": "The Investor's Podcast (We Study Billionaires)  - The Investor’s Podcast Network",
+  "publishTime": 1796864400,
+  "seq": 9784264,
+  "status": "summarized",
+  "tags": [
+   "fintech",
+   "equity-research"
+  ],
+  "title": "TIP868: Nubank (NU): Mispriced Compounder or Credit Cycle Casualty? w/ Kyle Grieve & Shawn O'Malley",
+  "url": "https://app.podwise.ai/dashboard/episodes/9784264",
+  "id": "9784264"
+ },
+ {
   "addedAt": "2026-12-09T23:46:29Z",
   "durationMin": 43,
   "hook": "→ 覆盖相关(工业与制造)：美国国防供应链重构与硬件技术栈",
