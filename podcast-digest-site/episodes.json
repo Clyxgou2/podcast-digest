@@ -1,5 +1,29 @@
 [
  {
+  "addedAt": "2026-12-11T05:46:25Z",
+  "durationMin": 13,
+  "lang": "en",
+  "lines": [
+   "The host notes that Europe's fragmented stock exchanges and lack of deep venture capital continue to drive innovative startups toward the US market for capital and scale.",
+   "The discussion highlights that Europe faces a widening productivity gap relative to the US due to significantly slower AI adoption and integration across industries.",
+   "Financial institutions identify cyber risk as a primary threat to stability, with the host observing that operational disruptions often originate from internal patching failures.",
+   "The defense sector is cited as a rare area of rapid growth in Europe, driven by urgent security demands stemming from the conflict in Ukraine."
+  ],
+  "podcast": "In Good Company with Nicolai Tangen",
+  "publishTime": 1796961600,
+  "seq": 9870044,
+  "status": "summarized",
+  "tags": [
+   "macro",
+   "ai-infra",
+   "cybersecurity",
+   "geopolitics-trade"
+  ],
+  "title": "Friday Wrap-Up: Europe's Strengths and Succession Planning",
+  "url": "https://app.podwise.ai/dashboard/episodes/9870044",
+  "id": "9870044"
+ },
+ {
   "addedAt": "2026-12-10T23:46:28Z",
   "durationMin": 50,
   "lang": "en",
