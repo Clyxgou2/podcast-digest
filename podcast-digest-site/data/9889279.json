@@ -1,0 +1,23 @@
+{
+  "addedAt": "2026-12-11T14:46:29Z",
+  "durationMin": 56,
+  "hook": "→ 观点卡：AI采用率与工作流重构",
+  "lang": "en",
+  "lines": [
+    "Benedict Evans and Steven Sinofsky argue that AI adoption remains broad but shallow, as current implementations primarily automate existing tasks rather than fundamentally restructuring workflows.",
+    "The speakers note that the primary bottleneck for enterprise AI is shifting from infrastructure constraints to \"imagination asymmetry,\" where the main challenge is the human capacity to conceive entirely new workflows.",
+    "The discussion highlights that massive AI output creates a \"slop grenade\" effect, where verification and institutional accountability become the critical constraints.",
+    "The hosts point out that successful AI deployment requires moving beyond generic chat interfaces toward domain-specific applications that encapsulate institutional context and specific business constraints."
+  ],
+  "podcast": "The a16z Show",
+  "publishTime": 1796986800,
+  "seq": 9889279,
+  "status": "summarized",
+  "tags": [
+    "ai-labs",
+    "enterprise-ai",
+    "history"
+  ],
+  "title": "The Missing Layer Between AI Models and Real Work | Benedict Evans & Steven Sinofsky",
+  "url": "https://app.podwise.ai/dashboard/episodes/9889279"
+}
