@@ -1,5 +1,29 @@
 [
  {
+  "addedAt": "2026-12-11T11:46:24Z",
+  "durationMin": 50,
+  "hook": "→ 观点卡：国家资本主义与战略资产征收",
+  "lang": "en",
+  "lines": [
+   "Nicholas Mulder argues that the traditional assumption of absolute property rights is giving way to a new era of state capitalism driven by geopolitical competition and national security concerns.",
+   "Governments are increasingly utilizing strategic interventions such as golden shares and forced equity stakes to exert control over vital industries like semiconductors and steel, as seen with Intel and Nexperia.",
+   "The guest highlights that expropriation serves as a tool of compensation politics, enabling states to manipulate asset valuations and bypass traditional ownership structures to achieve policy goals.",
+   "This normalization of state-led asset seizures in Western economies sets a global precedent that empowers emerging nations to nationalize critical natural resources without facing international condemnation."
+  ],
+  "podcast": "Odd Lots",
+  "publishTime": 1796979600,
+  "seq": 9887661,
+  "status": "summarized",
+  "tags": [
+   "geopolitics-trade",
+   "regulation",
+   "market-structure"
+  ],
+  "title": "How Expropriation Is Creating a New Age of State Capitalism",
+  "url": "https://app.podwise.ai/dashboard/episodes/9887661",
+  "id": "9887661"
+ },
+ {
   "addedAt": "2026-12-11T05:46:25Z",
   "durationMin": 13,
   "lang": "en",
