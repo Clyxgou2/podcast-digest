@@ -1,0 +1,23 @@
+{
+  "addedAt": "2026-12-11T23:46:24Z",
+  "durationMin": 272,
+  "hook": "→ 观点卡：Personal Agent与AI时代组织架构演变",
+  "lang": "zh",
+  "lines": [
+    "连续创业者齐俊元在访谈中指出，AI时代的产品形态正从任务导向转向以人为中心的Personal AI，其核心是通过跨场景数据连接实现主动式服务。",
+    "齐俊元分析认为，AI时代组织架构将趋向扁平化，传统中层管理职能被弱化，取而代之的是以节点为单位、强调端到端所有权的责任制。",
+    "他强调，AI Agent正在通过消除传统平台的中介属性重构商业连接，实现个体需求与原子化专业能力之间的直接匹配。",
+    "在产品开发范式上，嘉宾提出开发重心已从定义最终UI界面转向定义模型习得能力的路径，且早期阶段对Bad Case的深度归因远比DAU更重要。"
+  ],
+  "podcast": "张小珺Jùn｜商业访谈录",
+  "publishTime": 1796947200,
+  "seq": 9897330,
+  "status": "summarized",
+  "tags": [
+    "ai-agents",
+    "enterprise-ai",
+    "management-org"
+  ],
+  "title": "160. 齐俊元第二次创业的4小时访谈：洁癖、赛车、最乖的和最叛逆的、Personal Agent爆发脉络和新的网络",
+  "url": "https://app.podwise.ai/dashboard/episodes/9897330"
+}
