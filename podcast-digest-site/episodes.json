@@ -48,6 +48,28 @@
   "id": "9887661"
  },
  {
+  "addedAt": "2026-12-11T23:46:26Z",
+  "durationMin": 65,
+  "lang": "zh",
+  "lines": [
+   "节目指出公元前 12 世纪东地中海文明崩溃是由气候干旱、粮食短缺与人口迁徙共同引发的系统性“完美风暴”。",
+   "考古学家刘歆益在节目中谈到，青铜时代晚期是一个通过贸易与外交高度互联的全球化体系，其崩溃深刻重塑了后续铁器时代的文明格局。",
+   "嘉宾分析认为，“海上民族”并非统一的军事侵略集团，更像是动荡时代被迫流离失所、因生存压力而产生暴力的难民群体。",
+   "节目提到，迦南与塞浦路斯等地区在帝国体系崩溃后，通过技术革新与贸易重组成功填补了权力真空并实现逆势增长。"
+  ],
+  "podcast": "忽左忽右",
+  "publishTime": 1796979008,
+  "seq": 9893376,
+  "status": "summarized",
+  "tags": [
+   "history",
+   "society-work"
+  ],
+  "title": "523 考古学家刘歆益谈青铜时代大崩溃与「第一地中海」的覆亡",
+  "url": "https://app.podwise.ai/dashboard/episodes/9893376",
+  "id": "9893376"
+ },
+ {
   "addedAt": "2026-12-11T05:46:25Z",
   "durationMin": 13,
   "lang": "en",
@@ -70,6 +92,30 @@
   "title": "Friday Wrap-Up: Europe's Strengths and Succession Planning",
   "url": "https://app.podwise.ai/dashboard/episodes/9870044",
   "id": "9870044"
+ },
+ {
+  "addedAt": "2026-12-11T23:46:24Z",
+  "durationMin": 272,
+  "hook": "→ 观点卡：Personal Agent与AI时代组织架构演变",
+  "lang": "zh",
+  "lines": [
+   "连续创业者齐俊元在访谈中指出，AI时代的产品形态正从任务导向转向以人为中心的Personal AI，其核心是通过跨场景数据连接实现主动式服务。",
+   "齐俊元分析认为，AI时代组织架构将趋向扁平化，传统中层管理职能被弱化，取而代之的是以节点为单位、强调端到端所有权的责任制。",
+   "他强调，AI Agent正在通过消除传统平台的中介属性重构商业连接，实现个体需求与原子化专业能力之间的直接匹配。",
+   "在产品开发范式上，嘉宾提出开发重心已从定义最终UI界面转向定义模型习得能力的路径，且早期阶段对Bad Case的深度归因远比DAU更重要。"
+  ],
+  "podcast": "张小珺Jùn｜商业访谈录",
+  "publishTime": 1796947200,
+  "seq": 9897330,
+  "status": "summarized",
+  "tags": [
+   "ai-agents",
+   "enterprise-ai",
+   "management-org"
+  ],
+  "title": "160. 齐俊元第二次创业的4小时访谈：洁癖、赛车、最乖的和最叛逆的、Personal Agent爆发脉络和新的网络",
+  "url": "https://app.podwise.ai/dashboard/episodes/9897330",
+  "id": "9897330"
  },
  {
   "addedAt": "2026-12-10T23:46:28Z",
