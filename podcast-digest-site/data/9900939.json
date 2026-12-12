@@ -1,0 +1,22 @@
+{
+  "addedAt": "2026-12-12T14:46:25Z",
+  "durationMin": 15,
+  "hook": "→ 观点卡：分布式前沿模型实验室与多智能体网络",
+  "lang": "en",
+  "lines": [
+    "Vincent Weisser, CEO of Prime Intellect, argues that superintelligence is more likely to emerge from a decentralized network of self-improving agents rather than a centralized singleton model.",
+    "The speaker notes that distributing sovereign AI agents to individuals and corporations provides a more secure and pluralistic alternative to ultra-centralized AI systems.",
+    "Multi-agent systems applied to fields like biology and chip design create a recursive feedback loop that simultaneously accelerates technical capabilities and scientific discovery."
+  ],
+  "podcast": "The a16z Show",
+  "publishTime": 1797073200,
+  "seq": 9900939,
+  "status": "summarized",
+  "tags": [
+    "ai-labs",
+    "ai-agents",
+    "ai-infra"
+  ],
+  "title": "What If Superintelligence Belonged to Everyone? | Prime Intellect",
+  "url": "https://app.podwise.ai/dashboard/episodes/9900939"
+}

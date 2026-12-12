@@ -1,0 +1,24 @@
+{
+  "addedAt": "2026-12-12T14:46:24Z",
+  "durationMin": 84,
+  "hook": "→ 观点卡：前沿AI监管与开源生态演变",
+  "lang": "en",
+  "lines": [
+    "The hosts note that token usage has dramatically shifted from 80% closed-source to 80% open-source models over the past two years, driven by the demand for cost-efficiency and data sovereignty.",
+    "The speakers argue that legislative proposals to regulate frontier AI function as regulatory capture, utilizing low compute thresholds to impose compliance burdens that benefit incumbent firms at the expense of startups.",
+    "The panel highlights that restricting open-source AI development in the United States risks ceding technological leadership to international competitors and damaging long-term economic competitiveness.",
+    "The discussion suggests that the most probable long-term regulatory outcome for AI infrastructure is the classification of data centers as regulated utilities."
+  ],
+  "podcast": "All-In Podcast",
+  "publishTime": 1797040963,
+  "seq": 9901258,
+  "status": "summarized",
+  "tags": [
+    "ai-labs",
+    "regulation",
+    "geopolitics-trade",
+    "ai-infra"
+  ],
+  "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
+  "url": "https://app.podwise.ai/dashboard/episodes/9901258"
+}
