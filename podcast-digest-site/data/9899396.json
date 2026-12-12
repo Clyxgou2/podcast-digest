@@ -1,0 +1,24 @@
+{
+  "addedAt": "2026-12-12T05:46:23Z",
+  "durationMin": 61,
+  "hook": "→ 观点卡：AI 数据中心价值链与算力供给瓶颈",
+  "lang": "en",
+  "lines": [
+    "The host notes that the AI infrastructure boom faces financing headwinds as rising interest rates and tightening credit challenge neocloud providers like CoreWeave.",
+    "The program highlights that Nvidia is altering its supply chain strategy by pulling back on financial backstopping for smaller cloud players and mandating end-user disclosure.",
+    "The episode discusses how Amazon and Google remain better positioned to absorb data center costs compared to credit-constrained neocloud competitors.",
+    "The discussion highlights a growing strategic divide, with Anthropic CEO Dario Amodei taking a notably more outspoken stance on geopolitical risks and cybersecurity than rival lab leaders."
+  ],
+  "podcast": "Big Technology Podcast",
+  "publishTime": 1797038940,
+  "seq": 9899396,
+  "status": "summarized",
+  "tags": [
+    "ai-infra",
+    "ai-capex",
+    "ai-labs",
+    "semiconductors"
+  ],
+  "title": "AI Buildout in Trouble?, Sam Altman’s Future, Dario Unleashed",
+  "url": "https://app.podwise.ai/dashboard/episodes/9899396"
+}
