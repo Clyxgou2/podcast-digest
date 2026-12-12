@@ -1,5 +1,53 @@
 [
  {
+  "addedAt": "2026-12-12T14:46:25Z",
+  "durationMin": 15,
+  "hook": "→ 观点卡：分布式前沿模型实验室与多智能体网络",
+  "lang": "en",
+  "lines": [
+   "Vincent Weisser, CEO of Prime Intellect, argues that superintelligence is more likely to emerge from a decentralized network of self-improving agents rather than a centralized singleton model.",
+   "The speaker notes that distributing sovereign AI agents to individuals and corporations provides a more secure and pluralistic alternative to ultra-centralized AI systems.",
+   "Multi-agent systems applied to fields like biology and chip design create a recursive feedback loop that simultaneously accelerates technical capabilities and scientific discovery."
+  ],
+  "podcast": "The a16z Show",
+  "publishTime": 1797073200,
+  "seq": 9900939,
+  "status": "summarized",
+  "tags": [
+   "ai-labs",
+   "ai-agents",
+   "ai-infra"
+  ],
+  "title": "What If Superintelligence Belonged to Everyone? | Prime Intellect",
+  "url": "https://app.podwise.ai/dashboard/episodes/9900939",
+  "id": "9900939"
+ },
+ {
+  "addedAt": "2026-12-12T14:46:24Z",
+  "durationMin": 84,
+  "hook": "→ 观点卡：前沿AI监管与开源生态演变",
+  "lang": "en",
+  "lines": [
+   "The hosts note that token usage has dramatically shifted from 80% closed-source to 80% open-source models over the past two years, driven by the demand for cost-efficiency and data sovereignty.",
+   "The speakers argue that legislative proposals to regulate frontier AI function as regulatory capture, utilizing low compute thresholds to impose compliance burdens that benefit incumbent firms at the expense of startups.",
+   "The panel highlights that restricting open-source AI development in the United States risks ceding technological leadership to international competitors and damaging long-term economic competitiveness.",
+   "The discussion suggests that the most probable long-term regulatory outcome for AI infrastructure is the classification of data centers as regulated utilities."
+  ],
+  "podcast": "All-In Podcast",
+  "publishTime": 1797040963,
+  "seq": 9901258,
+  "status": "summarized",
+  "tags": [
+   "ai-labs",
+   "regulation",
+   "geopolitics-trade",
+   "ai-infra"
+  ],
+  "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
+  "url": "https://app.podwise.ai/dashboard/episodes/9901258",
+  "id": "9901258"
+ },
+ {
   "addedAt": "2026-12-12T05:46:23Z",
   "durationMin": 61,
   "hook": "→ 观点卡：AI 数据中心价值链与算力供给瓶颈",
