@@ -1,5 +1,29 @@
 [
  {
+  "addedAt": "2026-12-13T14:46:24Z",
+  "durationMin": 69,
+  "hook": "→ 观点卡：AI 对计算复杂性理论与密码学边界的重构",
+  "lang": "en",
+  "lines": [
+   "Tim Roughgarden argues that Russell Impagliazzo's 'Five Worlds' framework offers a powerful lens to analyze how recent AI advancements alter traditional computational complexity theory.",
+   "The host notes that while AI has historically focused on finding efficient upper-bound algorithms, its emerging ability to generate mathematical lower-bound proofs challenges the conventional zero-sum view between algorithmic and cryptographic progress.",
+   "Roughgarden highlights that an ultimate resolution to P vs. NP might not destroy cryptography; instead, a potential computational utopia could enable efficient problem-solving while preserving hard-to-invert functions for security.",
+   "The episode details how AI can functionally solve undecidable problems for human-relevant instances, creating an illusion of mastery despite general mathematical impossibilities."
+  ],
+  "podcast": "The a16z Show",
+  "publishTime": 1797159600,
+  "seq": 9906949,
+  "status": "summarized",
+  "tags": [
+   "ai-labs",
+   "cybersecurity",
+   "semiconductors"
+  ],
+  "title": "The Five Worlds of Computing | Tim Roughgarden on P vs. NP",
+  "url": "https://app.podwise.ai/dashboard/episodes/9906949",
+  "id": "9906949"
+ },
+ {
   "addedAt": "2026-12-13T02:46:24Z",
   "durationMin": 124,
   "hook": "→ 观点卡：长期复利与投资人性格同构性",
