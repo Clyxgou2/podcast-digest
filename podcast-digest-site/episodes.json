@@ -1,5 +1,30 @@
 [
  {
+  "addedAt": "2026-12-14T14:46:27Z",
+  "durationMin": 60,
+  "hook": "→ 观点卡：AI重塑软件工程与开源模型安全",
+  "lang": "en",
+  "lines": [
+   "Reid Hoffman argues that coding agents will not eliminate software developers, but will instead shift their roles toward orchestrating, evaluating, and refactoring agentic outputs.",
+   "The guest notes that the proliferation of open-weight models is triggering a cybersecurity hurricane, as offensive capabilities outpace defensive infrastructure.",
+   "The episode highlights that AI-native companies achieve a competitive advantage by rebuilding entire workflows from scratch rather than retrofitting legacy systems.",
+   "Hoffman points out that plummeting experimentation costs require founders to prioritize functional prototypes over abstract pitches to secure venture funding."
+  ],
+  "podcast": "The a16z Show",
+  "publishTime": 1797246000,
+  "seq": 9935566,
+  "status": "summarized",
+  "tags": [
+   "ai-labs",
+   "enterprise-ai",
+   "cybersecurity",
+   "venture-capital"
+  ],
+  "title": "The New Theory of the Game | Reid Hoffman on Building in the AI Era",
+  "url": "https://app.podwise.ai/dashboard/episodes/9935566",
+  "id": "9935566"
+ },
+ {
   "addedAt": "2026-12-14T11:46:23Z",
   "durationMin": 48,
   "hook": "→ 观点卡：私募股权LP-GP关系与AI对软件资产的估值压力",
