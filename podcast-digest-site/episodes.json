@@ -1,5 +1,52 @@
 [
  {
+  "addedAt": "2026-12-14T11:46:23Z",
+  "durationMin": 48,
+  "hook": "→ 观点卡：私募股权LP-GP关系与AI对软件资产的估值压力",
+  "lang": "en",
+  "lines": [
+   "Dan Rasmussen and Lisa Murray argue that the LP-GP relationship operates as a matching process rather than a persuasion exercise, requiring deep alignment between investor needs and manager philosophy.",
+   "The speakers note that geographic and social distance from major financial hubs can provide a structural advantage by reducing groupthink and fostering independent investment thought.",
+   "They emphasize that private equity strategies mimicking index-level concentration in risky software businesses remain particularly vulnerable to current valuation pressures and AI disruption.",
+   "The discussion highlights that active management is essential in niche areas like international small-cap equities and specific fixed-income categories where passive alternatives are absent."
+  ],
+  "podcast": "Capital Allocators – Inside the Institutional Investment Industry",
+  "publishTime": 1797238800,
+  "seq": 9935230,
+  "status": "summarized",
+  "tags": [
+   "private-equity",
+   "equity-research",
+   "venture-capital"
+  ],
+  "title": "Both Sides of the LP-GP Relationship – Dan Rasmussen & Lisa Murray (EP.532)",
+  "url": "https://app.podwise.ai/dashboard/episodes/9935230",
+  "id": "9935230"
+ },
+ {
+  "addedAt": "2026-12-14T11:46:25Z",
+  "durationMin": 25,
+  "lang": "en",
+  "lines": [
+   "Lina Khan argues on Odd Lots that antitrust enforcement is critical for managing AI market concentration, rejecting the claim that frontier AI labs require antitrust exemptions for safety collaboration.",
+   "The guest notes that protecting legacy tech giants or 'national champions' under the guise of geopolitical competitiveness stifles long-term technological innovation.",
+   "She highlights that cross-investments between incumbent tech monopolies and emerging AI labs warrant rigorous scrutiny to prevent the co-option of new technologies.",
+   "When market concentration undermines natural competition, the discussion emphasizes that applying a public utility framework—such as structural separation and interoperability rules—becomes necessary."
+  ],
+  "podcast": "Odd Lots",
+  "publishTime": 1797238800,
+  "seq": 9934017,
+  "status": "summarized",
+  "tags": [
+   "regulation",
+   "ai-labs",
+   "ai-infra"
+  ],
+  "title": "Lina Khan on the Right Way to Regulate AI",
+  "url": "https://app.podwise.ai/dashboard/episodes/9934017",
+  "id": "9934017"
+ },
+ {
   "addedAt": "2026-12-13T14:46:24Z",
   "durationMin": 69,
   "hook": "→ 观点卡：AI 对计算复杂性理论与密码学边界的重构",
