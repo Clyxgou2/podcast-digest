@@ -1,0 +1,23 @@
+{
+  "addedAt": "2026-12-15T14:46:31Z",
+  "durationMin": 53,
+  "hook": "→ 观点卡：AI资本开支与算力供应链瓶颈",
+  "lang": "en",
+  "lines": [
+    "Alan Waxman notes that the AI buildout is the largest capital expenditure in history, forcing a shift from traditional low-cost software scaling to a heavily capital-intensive infrastructure model.",
+    "The program highlights a severe supply chain bottleneck where roughly $200 billion in advanced chips are currently sitting in warehouses, awaiting data center capacity constrained by power availability.",
+    "Waxman points out that the credit market for AI infrastructure is experiencing friction as takeout financing fails to recycle efficiently due to project delays and financial concentration limits.",
+    "Late-stage AI companies must integrate rigorous risk-management functions to handle the existential threats of massive, multi-year compute commitments according to the guest."
+  ],
+  "podcast": "The a16z Show",
+  "publishTime": 1797332400,
+  "seq": 9941782,
+  "status": "summarized",
+  "tags": [
+    "ai-capex",
+    "ai-infra",
+    "venture-capital"
+  ],
+  "title": "AI Needs a New Capital Playbook | Alan Waxman",
+  "url": "https://app.podwise.ai/dashboard/episodes/9941782"
+}
