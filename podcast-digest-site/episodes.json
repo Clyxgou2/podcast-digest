@@ -1,5 +1,74 @@
 [
  {
+  "addedAt": "2026-12-15T14:46:33Z",
+  "durationMin": 121,
+  "hook": "→ 观点卡：Berkshire投资框架与供应链回流",
+  "lang": "en",
+  "lines": [
+   "Todd Combs reflects on his 15-year partnership at Berkshire Hathaway, emphasizing that Warren Buffett and Charlie Munger prioritize qualitative moats and durable competitive advantages over quantitative modeling.",
+   "Combs notes that alpha in public markets requires extreme concentration in generational compounders, and argues that correct pricing serves as the ultimate margin of safety against unquantified risks.",
+   "Leading JPMorgan’s Strategic Resiliency Initiative, Combs advocates for domestic reindustrialization across defense technology, energy, and biopharma to counter the vulnerabilities of global supply chain outsourcing."
+  ],
+  "podcast": "Invest Like the Best with Patrick O'Shaughnessy",
+  "publishTime": 1797339600,
+  "seq": 9942723,
+  "status": "summarized",
+  "tags": [
+   "private-equity",
+   "industrials",
+   "equity-research"
+  ],
+  "title": "Todd Combs on Learning From Buffett, Backing Anthropic, and Rebuilding What America Outsourced - [Invest Like the Best, EP.505]",
+  "url": "https://app.podwise.ai/dashboard/episodes/9942723",
+  "id": "9942723"
+ },
+ {
+  "addedAt": "2026-12-15T14:46:31Z",
+  "durationMin": 53,
+  "hook": "→ 观点卡：AI资本开支与算力供应链瓶颈",
+  "lang": "en",
+  "lines": [
+   "Alan Waxman notes that the AI buildout is the largest capital expenditure in history, forcing a shift from traditional low-cost software scaling to a heavily capital-intensive infrastructure model.",
+   "The program highlights a severe supply chain bottleneck where roughly $200 billion in advanced chips are currently sitting in warehouses, awaiting data center capacity constrained by power availability.",
+   "Waxman points out that the credit market for AI infrastructure is experiencing friction as takeout financing fails to recycle efficiently due to project delays and financial concentration limits.",
+   "Late-stage AI companies must integrate rigorous risk-management functions to handle the existential threats of massive, multi-year compute commitments according to the guest."
+  ],
+  "podcast": "The a16z Show",
+  "publishTime": 1797332400,
+  "seq": 9941782,
+  "status": "summarized",
+  "tags": [
+   "ai-capex",
+   "ai-infra",
+   "venture-capital"
+  ],
+  "title": "AI Needs a New Capital Playbook | Alan Waxman",
+  "url": "https://app.podwise.ai/dashboard/episodes/9941782",
+  "id": "9941782"
+ },
+ {
+  "addedAt": "2026-12-15T14:46:29Z",
+  "durationMin": 134,
+  "lang": "zh",
+  "lines": [
+   "嘉宾刘海龙指出，传统大众媒介的衰落标志着传播权力的去中心化，内容消费已从精英单向教育转向大众参与式互动。",
+   "互联网舆论对强者的审视存在幸存者偏差，算法推荐机制放大了攻击性内容，导致强者在舆论场中呈现出被动弱势的假象。",
+   "社交媒体平台已演变为事实上的信息基础设施，但因缺乏公共媒体的治理规则，在信息治理中陷入了既无权核实又无法放任的困境。",
+   "在人工智能与信息碎片化的冲击下，传统媒体的价值已转型为“策展人”，核心职能在于对海量信息进行筛选、核实与赋予意义。"
+  ],
+  "podcast": "高能量",
+  "publishTime": 1797317368,
+  "seq": 9942731,
+  "status": "summarized",
+  "tags": [
+   "society-work",
+   "management-org"
+  ],
+  "title": "Vol.248 访问思考者2｜对话刘海龙：出圈、网暴与舆论逻辑",
+  "url": "https://app.podwise.ai/dashboard/episodes/9942731",
+  "id": "9942731"
+ },
+ {
   "addedAt": "2026-12-14T14:46:27Z",
   "durationMin": 60,
   "hook": "→ 观点卡：AI重塑软件工程与开源模型安全",
