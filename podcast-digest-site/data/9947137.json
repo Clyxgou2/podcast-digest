@@ -1,0 +1,23 @@
+{
+  "addedAt": "2026-12-16T05:46:30Z",
+  "durationMin": 64,
+  "hook": "→ 观点卡：Mistral CEO 谈欧洲 AI 主权与开源模型路线",
+  "lang": "en",
+  "lines": [
+    "Mistral CEO Arthur Mensch argues that open-weight models are a strategic necessity for European enterprises seeking to maintain data sovereignty and avoid dependency on US-based closed monopolies.",
+    "The guest notes that the performance gap between open-weight and closed-frontier models is merely a four-to-six-month delay dictated by training compute volume.",
+    "He points out that high-performance AI engineering teams now operate as 'software factories,' where individual engineers leverage asynchronous agent systems to dramatically increase output per capita.",
+    "Mensch highlights that future career opportunities will center on applying AI to complex physical domains like biology and aerospace rather than foundational model development."
+  ],
+  "podcast": "In Good Company with Nicolai Tangen",
+  "publishTime": 1797393600,
+  "seq": 9947137,
+  "status": "summarized",
+  "tags": [
+    "ai-labs",
+    "ai-infra",
+    "geopolitics-trade"
+  ],
+  "title": "Arthur Mensch: Building Mistral, Europe's AI Independence and Cyber Threats",
+  "url": "https://app.podwise.ai/dashboard/episodes/9947137"
+}
