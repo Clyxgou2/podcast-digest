@@ -1,0 +1,24 @@
+{
+  "addedAt": "2026-12-16T23:46:30Z",
+  "durationMin": 25,
+  "hook": "→ 观点卡：AI重塑物理世界与2027年前沿实验室演进",
+  "lang": "en",
+  "lines": [
+    "The a16z podcast highlights that AI is shifting toward actively shaping the physical world and complex enterprise operations by 2027 through automated hardware engineering and simulation.",
+    "The speakers note that scaling scientific discovery requires modeling the tacit knowledge and negative experimental results of expert researchers rather than relying solely on published positive papers.",
+    "The show argues that cybersecurity is transitioning from a reactive cost center into an active competitive moat driven by autonomous defensive agents.",
+    "The hosts point out that biocomputing innovations, such as using human neuronal tissue for drug testing, and the automation of clinical procedures are poised to lower marginal costs across healthcare."
+  ],
+  "podcast": "The a16z Show",
+  "publishTime": 1797418800,
+  "seq": 9948734,
+  "status": "summarized",
+  "tags": [
+    "ai-labs",
+    "ai-infra",
+    "enterprise-ai",
+    "healthcare-pharma"
+  ],
+  "title": "The Big Ideas Shaping 2027",
+  "url": "https://app.podwise.ai/dashboard/episodes/9948734"
+}

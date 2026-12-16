@@ -1,0 +1,23 @@
+{
+  "addedAt": "2026-12-16T23:46:34Z",
+  "durationMin": 66,
+  "hook": "→ 观点卡：AWS AI资本开支与推理基础设施布局",
+  "lang": "en",
+  "lines": [
+    "Amazon CEO Andy Jassy projects that AWS is positioned to become a trillion-dollar revenue business as generative AI drives cloud adoption at a rate 440 times faster than the original cloud migration wave.",
+    "Jassy notes that enterprise AI adoption currently follows a 'barbell' pattern, characterized by massive compute demand from frontier labs on one end and practical cost-optimization use cases in traditional businesses on the other.",
+    "He emphasizes that enterprises strongly reject vendor lock-in, preferring platforms that offer access to a diverse array of models rather than relying on a single dominant tool.",
+    "Addressing infrastructure constraints, Jassy points out that data center expansion requires a two-year capital lead time, backed by a 30-year physical asset lifespan and a 5-6 year server hardware refresh cycle."
+  ],
+  "podcast": "All-In Podcast",
+  "publishTime": 1797440435,
+  "seq": 9951762,
+  "status": "summarized",
+  "tags": [
+    "ai-infra",
+    "ai-labs",
+    "ai-capex"
+  ],
+  "title": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
+  "url": "https://app.podwise.ai/dashboard/episodes/9951762"
+}

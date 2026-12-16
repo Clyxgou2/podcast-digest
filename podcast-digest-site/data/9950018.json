@@ -1,0 +1,23 @@
+{
+  "addedAt": "2026-12-16T23:46:32Z",
+  "durationMin": 45,
+  "hook": "→ 观点卡：开源AI与大模型算力分布",
+  "lang": "en",
+  "lines": [
+    "Clem Delangue argues that open-source AI serves as a vital counterweight to prevent the extreme concentration of power and wealth within a small group of closed-source frontier labs.",
+    "The episode highlights market data showing that open-weight models now account for 70 to 80 percent of token usage in coding and related tasks.",
+    "Hugging Face advocates for distributed AI development to provide startups and enterprises with cost-effective, customizable alternatives to expensive proprietary generalist APIs.",
+    "The guest notes that open-source models help bridge the cybersecurity asymmetry by granting defenders accessible tools to secure infrastructure independently."
+  ],
+  "podcast": "Big Technology Podcast",
+  "publishTime": 1797438180,
+  "seq": 9950018,
+  "status": "summarized",
+  "tags": [
+    "ai-labs",
+    "ai-infra",
+    "semiconductors"
+  ],
+  "title": "The Case For Open Source AI — With Clem Delangue",
+  "url": "https://app.podwise.ai/dashboard/episodes/9950018"
+}
