@@ -1,5 +1,100 @@
 [
  {
+  "addedAt": "2026-12-16T23:46:34Z",
+  "durationMin": 66,
+  "hook": "→ 观点卡：AWS AI资本开支与推理基础设施布局",
+  "lang": "en",
+  "lines": [
+   "Amazon CEO Andy Jassy projects that AWS is positioned to become a trillion-dollar revenue business as generative AI drives cloud adoption at a rate 440 times faster than the original cloud migration wave.",
+   "Jassy notes that enterprise AI adoption currently follows a 'barbell' pattern, characterized by massive compute demand from frontier labs on one end and practical cost-optimization use cases in traditional businesses on the other.",
+   "He emphasizes that enterprises strongly reject vendor lock-in, preferring platforms that offer access to a diverse array of models rather than relying on a single dominant tool.",
+   "Addressing infrastructure constraints, Jassy points out that data center expansion requires a two-year capital lead time, backed by a 30-year physical asset lifespan and a 5-6 year server hardware refresh cycle."
+  ],
+  "podcast": "All-In Podcast",
+  "publishTime": 1797440435,
+  "seq": 9951762,
+  "status": "summarized",
+  "tags": [
+   "ai-infra",
+   "ai-labs",
+   "ai-capex"
+  ],
+  "title": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
+  "url": "https://app.podwise.ai/dashboard/episodes/9951762",
+  "id": "9951762"
+ },
+ {
+  "addedAt": "2026-12-16T23:46:32Z",
+  "durationMin": 45,
+  "hook": "→ 观点卡：开源AI与大模型算力分布",
+  "lang": "en",
+  "lines": [
+   "Clem Delangue argues that open-source AI serves as a vital counterweight to prevent the extreme concentration of power and wealth within a small group of closed-source frontier labs.",
+   "The episode highlights market data showing that open-weight models now account for 70 to 80 percent of token usage in coding and related tasks.",
+   "Hugging Face advocates for distributed AI development to provide startups and enterprises with cost-effective, customizable alternatives to expensive proprietary generalist APIs.",
+   "The guest notes that open-source models help bridge the cybersecurity asymmetry by granting defenders accessible tools to secure infrastructure independently."
+  ],
+  "podcast": "Big Technology Podcast",
+  "publishTime": 1797438180,
+  "seq": 9950018,
+  "status": "summarized",
+  "tags": [
+   "ai-labs",
+   "ai-infra",
+   "semiconductors"
+  ],
+  "title": "The Case For Open Source AI — With Clem Delangue",
+  "url": "https://app.podwise.ai/dashboard/episodes/9950018",
+  "id": "9950018"
+ },
+ {
+  "addedAt": "2026-12-16T23:46:30Z",
+  "durationMin": 25,
+  "hook": "→ 观点卡：AI重塑物理世界与2027年前沿实验室演进",
+  "lang": "en",
+  "lines": [
+   "The a16z podcast highlights that AI is shifting toward actively shaping the physical world and complex enterprise operations by 2027 through automated hardware engineering and simulation.",
+   "The speakers note that scaling scientific discovery requires modeling the tacit knowledge and negative experimental results of expert researchers rather than relying solely on published positive papers.",
+   "The show argues that cybersecurity is transitioning from a reactive cost center into an active competitive moat driven by autonomous defensive agents.",
+   "The hosts point out that biocomputing innovations, such as using human neuronal tissue for drug testing, and the automation of clinical procedures are poised to lower marginal costs across healthcare."
+  ],
+  "podcast": "The a16z Show",
+  "publishTime": 1797418800,
+  "seq": 9948734,
+  "status": "summarized",
+  "tags": [
+   "ai-labs",
+   "ai-infra",
+   "enterprise-ai",
+   "healthcare-pharma"
+  ],
+  "title": "The Big Ideas Shaping 2027",
+  "url": "https://app.podwise.ai/dashboard/episodes/9948734",
+  "id": "9948734"
+ },
+ {
+  "addedAt": "2026-12-16T23:46:29Z",
+  "durationMin": 82,
+  "lang": "zh",
+  "lines": [
+   "百曜科技创始人李鑫在节目中指出，AI 虚拟细胞通过对细胞状态建模，将生命科学从试错范式推向了高置信度的计算预测范式。",
+   "虚拟细胞模型当前正从基因表达表征学习向捕捉细胞动力学规律的世界模型演进，零样本泛化能力成为其核心竞争力。",
+   "该技术与传统 AI 制药高度互补，专注于靶点发现、机制解析及临床转化中的患者敏感性分层，有望在未来两年内实现产业突破。",
+   "节目强调，虚拟细胞的产业落地不能仅依赖开源数据，必须通过构建干湿闭环的自产数据体系来进行精准的数据采集与验证。"
+  ],
+  "podcast": "高能量",
+  "publishTime": 1797409136,
+  "seq": 9949002,
+  "status": "summarized",
+  "tags": [
+   "ai-infra",
+   "healthcare-pharma"
+  ],
+  "title": "Vol.249 产业观察46｜当AI试图模拟生命：虚拟细胞从理解到设计生命的三座山峰",
+  "url": "https://app.podwise.ai/dashboard/episodes/9949002",
+  "id": "9949002"
+ },
+ {
   "addedAt": "2026-12-16T05:46:30Z",
   "durationMin": 64,
   "hook": "→ 观点卡：Mistral CEO 谈欧洲 AI 主权与开源模型路线",
