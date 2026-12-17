@@ -1,0 +1,23 @@
+{
+  "addedAt": "2026-12-17T11:46:29Z",
+  "durationMin": 50,
+  "hook": "→ 观点卡：AI算力市场碎片化与Neocloud资本效率压力",
+  "lang": "en",
+  "lines": [
+    "The GPU compute market currently functions as a fragmented, relationship-based ecosystem resembling a freight brokerage, lacking a true spot market mechanism.",
+    "Erik Bernhardsson notes that neocloud providers are shifting credit risk onto consumers through aggressive upfront prepayment requirements, driven by tightening capital markets.",
+    "NVIDIA actively maintains market fragmentation by selectively allocating GPUs to smaller providers, preventing the formation of a dominant buyer group that could exert pricing power.",
+    "Infrastructure abstraction layers are becoming critical for developers to bypass rigid cloud environments, while specialized models continue to outperform general-purpose transformers in domains requiring deep physical or molecular understanding."
+  ],
+  "podcast": "Odd Lots",
+  "publishTime": 1797498000,
+  "seq": 9955365,
+  "status": "summarized",
+  "tags": [
+    "ai-infra",
+    "ai-capex",
+    "semiconductors"
+  ],
+  "title": "What a Major Compute Buyer Is Seeing in the Market Right Now",
+  "url": "https://app.podwise.ai/dashboard/episodes/9955365"
+}
