@@ -1,0 +1,23 @@
+{
+  "addedAt": "2026-12-18T14:46:34Z",
+  "durationMin": 50,
+  "hook": "→ 观点卡：AI 数据中心资本开支与私募债融资结构",
+  "lang": "en",
+  "lines": [
+    "Marc Lipschultz, co-CEO of Blue Owl, argues that the current AI and digital infrastructure build-out requires capital investment on a scale that surpasses historical projects like the US railroad and highway systems.",
+    "The guest highlights that private credit has evolved into a critical long-duration capital source to bridge the gap left by banks, functioning as a stable, one-stop solution for hyperscale data center projects.",
+    "Lipschultz notes that private credit market narratives often misidentify risk, explaining that the significantly larger equity layer acts as the primary buffer against systemic vulnerabilities.",
+    "The host and guest discuss how alternative asset management relies on predictability, privacy, and partnership to finance the massive physical infrastructure essential for AI and cloud computing."
+  ],
+  "podcast": "The a16z Show",
+  "publishTime": 1797591600,
+  "seq": 9961577,
+  "status": "summarized",
+  "tags": [
+    "ai-infra",
+    "ai-capex",
+    "private-equity"
+  ],
+  "title": "The Capital Behind the AI Buildout | Blue Owl’s Marc Lipschultz",
+  "url": "https://app.podwise.ai/dashboard/episodes/9961577"
+}
