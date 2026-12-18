@@ -1,0 +1,24 @@
+{
+  "addedAt": "2026-12-18T05:46:34Z",
+  "durationMin": 14,
+  "hook": "→ 观点卡：AI开源模型加速网络安全威胁与数据主权博弈",
+  "lang": "en",
+  "lines": [
+    "The host notes that the distillation of closed AI models into open-source formats has drastically accelerated cyberattacks, reducing the patching window from weeks to hours.",
+    "The discussion highlights a systemic deterioration in corporate governance and shareholder rights, marked by unequal share classes and restrictive board structures in major tech firms.",
+    "European AI firms emphasize that sovereign, localized data hosting is critical to balance model performance with security amid rising distrust in foreign infrastructure.",
+    "Corporate leaders point out that utilizing older, less complex AI models for routine operations delivers major cost efficiencies without performance loss."
+  ],
+  "podcast": "In Good Company with Nicolai Tangen",
+  "publishTime": 1797566400,
+  "seq": 9960022,
+  "status": "summarized",
+  "tags": [
+    "ai-labs",
+    "cybersecurity",
+    "management-org",
+    "geopolitics-trade"
+  ],
+  "title": "Friday Wrap-Up: Takeaways from 2026",
+  "url": "https://app.podwise.ai/dashboard/episodes/9960022"
+}
