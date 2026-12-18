@@ -1,5 +1,29 @@
 [
  {
+  "addedAt": "2026-12-18T11:46:36Z",
+  "durationMin": 55,
+  "hook": "→ 观点卡：AI资本开支回报率与宏观流动性",
+  "lang": "en",
+  "lines": [
+   "Goldman Sachs Chief Economist Jan Hatzius and Chief US Equity Strategist Ben Snider note that the U.S. private sector is running a financial surplus of 3-4% of GDP, providing a solid buffer for the 2027 macroeconomic outlook despite ongoing geopolitical and inflation volatility.",
+   "The speakers highlight that the AI investment cycle is transitioning toward tangible productivity, though broad-based gains remain limited as AI adoption currently stands at roughly 25% of U.S. companies.",
+   "Snider points out that the equity market has shifted from net buybacks to record issuance, increasing the market's reliance on household demand to absorb new supply.",
+   "The strategists analyze that rising federal debt-to-GDP ratios continue to exert upward pressure on long-term yields, with empirical models suggesting each percentage point increase in debt adds roughly 2-3 basis points to the term premium."
+  ],
+  "podcast": "Odd Lots",
+  "publishTime": 1797584400,
+  "seq": 9961050,
+  "status": "summarized",
+  "tags": [
+   "ai-capex",
+   "macro",
+   "equity-research"
+  ],
+  "title": "Goldman's Hatzius and Snider on What Stocks and the Economy Will Do in 2027",
+  "url": "https://app.podwise.ai/dashboard/episodes/9961050",
+  "id": "9961050"
+ },
+ {
   "addedAt": "2026-12-18T05:46:34Z",
   "durationMin": 14,
   "hook": "→ 观点卡：AI开源模型加速网络安全威胁与数据主权博弈",
