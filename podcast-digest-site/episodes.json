@@ -1,5 +1,28 @@
 [
  {
+  "addedAt": "2026-12-19T14:46:30Z",
+  "durationMin": 119,
+  "hook": "→ 观点卡：AI资本开支与前沿模型投资逻辑",
+  "lang": "en",
+  "lines": [
+   "Martin Casado argues that the AI landscape remains in its infancy, with the greatest opportunities lying at the edges of frontier models driven by massive capital deployment.",
+   "He notes that the primary limitation to current progress is a lack of ambition and a conditioned expectation of technical failure rather than hardware or data constraints.",
+   "The conversation highlights that venture capital in the AI era has shifted into a scale-up game where traditional technical diligence is secondary to market-level intuition.",
+   "Private markets are identified as more effective engines for disruptive innovation than public markets by insulating companies from short-term quarterly pressures."
+  ],
+  "podcast": "The a16z Show",
+  "publishTime": 1797678000,
+  "seq": 9970148,
+  "status": "summarized",
+  "tags": [
+   "ai-labs",
+   "venture-capital"
+  ],
+  "title": "Martin Casado: Go Find the Frontier | Dialectic",
+  "url": "https://app.podwise.ai/dashboard/episodes/9970148",
+  "id": "9970148"
+ },
+ {
   "addedAt": "2026-12-19T02:46:32Z",
   "durationMin": 46,
   "hook": "→ 观点卡：OpenAI语音交互与Microsoft Copilot企业端采用瓶颈",
