@@ -1,0 +1,23 @@
+{
+  "addedAt": "2026-12-19T02:46:32Z",
+  "durationMin": 46,
+  "hook": "→ 观点卡：OpenAI语音交互与Microsoft Copilot企业端采用瓶颈",
+  "lang": "en",
+  "lines": [
+    "OpenAI's advanced voice interface marks a paradigm shift toward real-time, voice-driven navigation that renders traditional graphical user interfaces increasingly obsolete.",
+    "The hosts note that granting AI agents deep system control creates massive data privacy concerns while effectively commoditizing traditional IT support services.",
+    "The discussion highlights a sharp deceleration in Microsoft 365 Copilot seat growth, signaling potential hurdles in enterprise adoption for flagship productivity tools.",
+    "Meta is actively shifting its AI strategy toward enterprise applications with the Muse assistant, navigating the tension between reducing screen time and ad-based revenues."
+  ],
+  "podcast": "Big Technology Podcast",
+  "publishTime": 1797631980,
+  "seq": 9965075,
+  "status": "summarized",
+  "tags": [
+    "ai-labs",
+    "enterprise-ai",
+    "saas"
+  ],
+  "title": "OpenAI’s Stunning New Voice AI, Meta’s 2027 Ambitions, Microsoft’s Copilot Woes",
+  "url": "https://app.podwise.ai/dashboard/episodes/9965075"
+}
