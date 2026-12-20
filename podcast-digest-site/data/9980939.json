@@ -1,0 +1,23 @@
+{
+  "addedAt": "2026-12-20T23:46:28Z",
+  "durationMin": 79,
+  "hook": "→ 观点卡：OpenAI 经济学家论企业级 AI 采用深度与真实成本框架",
+  "lang": "en",
+  "lines": [
+    "OpenAI Chief Economist Ronnie Chatterji argues that the real economic story of AGI lies in the depth of enterprise adoption rather than mere breadth, driven by top-down leadership and change management.",
+    "Chatterji notes that the productivity gap is widening between the top 10% of firms and the median, highlighting a deep tech phenomenon characterized by massive capital requirements and national security implications.",
+    "The panel warns that cost-per-token metrics obscure the true economic burden, advising business leaders to evaluate AI using a real cost framework that incorporates the expense of human rework.",
+    "Data indicates that employees using AI perform about 43% of their tasks outside formal job descriptions, demonstrating that the technology reduces cross-functional friction and flattens organizational structures."
+  ],
+  "podcast": "The a16z Show",
+  "publishTime": 1797794623,
+  "seq": 9980939,
+  "status": "summarized",
+  "tags": [
+    "ai-labs",
+    "enterprise-ai",
+    "ai-capex"
+  ],
+  "title": "The Path to AGI Runs Through the Enterprise | OpenAI’s Ronnie Chatterji",
+  "url": "https://app.podwise.ai/dashboard/episodes/9980939"
+}
