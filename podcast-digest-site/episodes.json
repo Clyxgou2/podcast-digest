@@ -1,5 +1,28 @@
 [
  {
+  "addedAt": "2026-12-20T02:46:28Z",
+  "durationMin": 90,
+  "hook": "→ 覆盖相关(TT): 工业与数据中心温控估值",
+  "lang": "en",
+  "lines": [
+   "The hosts analyze Trane Technologies as an elite industrial business possessing a massive installed base of commercial chillers that generate multi-decade, high-margin recurring service revenues.",
+   "Despite a 27% earnings per share compound growth rate since 2020 and strong tailwinds in AI data center cooling, the stock trades at a premium valuation of 30 times earnings, leaving little margin of safety.",
+   "The speakers note that the 'nobody gets fired for buying IBM' effect acts as a powerful competitive moat in mission-critical HVAC applications, where failure costs vastly outweigh equipment price.",
+   "They conclude that while the company demonstrates operational excellence and disciplined capital allocation through share buybacks, current valuation multiples mean it fails to meet value-focused return hurdles."
+  ],
+  "podcast": "The Investor's Podcast (We Study Billionaires)  - The Investor’s Podcast Network",
+  "publishTime": 1797728400,
+  "seq": 9974169,
+  "status": "summarized",
+  "tags": [
+   "industrials",
+   "equity-research"
+  ],
+  "title": "TIP870: Trane Technologies (TT): An Elite Industrial Flying Under the Radar w/ Kyle Grieve & Shawn O’Malley",
+  "url": "https://app.podwise.ai/dashboard/episodes/9974169",
+  "id": "9974169"
+ },
+ {
   "addedAt": "2026-12-19T14:46:30Z",
   "durationMin": 119,
   "hook": "→ 观点卡：AI资本开支与前沿模型投资逻辑",
