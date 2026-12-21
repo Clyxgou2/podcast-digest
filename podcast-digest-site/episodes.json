@@ -1,5 +1,27 @@
 [
  {
+  "addedAt": "2026-12-21T23:46:38Z",
+  "durationMin": 48,
+  "lang": "en",
+  "lines": [
+   "Manuel Bronstein argues that as AI makes creation cheap, the scarce asset is taste; product leaders must be data-informed rather than data-driven, maintaining a strong point of view, editing discipline, and anticipation of second- and third-order effects.",
+   "He notes that Google Assistant correctly identified the intent-fulfillment model, but over-indexed on voice due to smart speaker form factors, missed generative capabilities, and relied on statistical models that hit limits before transformers.",
+   "Discussing platform shifts, he highlights that while creation tools lower barriers and team size, durable product success still requires robust recommendation systems, social co-play, and multimodal interfaces that remove friction.",
+   "He predicts that the next wave of AI will bring concierge-style services to the mass market while sparking a counter-trend toward live, in-real-life shared experiences to counter hyper-personalized isolation."
+  ],
+  "podcast": "The a16z Show",
+  "publishTime": 1797850800,
+  "seq": 9987497,
+  "status": "summarized",
+  "tags": [
+   "product-design",
+   "enterprise-ai"
+  ],
+  "title": "From Xbox to Roblox: The New Rules of Consumer AI",
+  "url": "https://app.podwise.ai/dashboard/episodes/9987497",
+  "id": "9987497"
+ },
+ {
   "addedAt": "2026-12-21T14:46:36Z",
   "durationMin": 103,
   "lang": "zh",
@@ -19,6 +41,31 @@
   "title": "一切的答案在于：人是生命！不是智能",
   "url": "https://app.podwise.ai/dashboard/episodes/9987313",
   "id": "9987313"
+ },
+ {
+  "addedAt": "2026-12-21T23:46:36Z",
+  "durationMin": 366,
+  "hook": "→ 观点卡：AI for Science 物理闭环与生物大模型数据获取",
+  "lang": "zh",
+  "lines": [
+   "斯坦福大学教授丛乐在节目中指出，AI for Science 是继 AI4AI 之后的下一条主线，当模型实现自我迭代时，科学将成为算力可规模化、价值上限近乎无限的新战场。",
+   "嘉宾认为，数学和理论物理可在数字世界闭环，而药物与材料则必须在物理世界验证，GPT-6（Astra）已能通过视觉和自然语言控制机械手完成试管操作，成本而非可行性成为主要工程障碍。",
+   "丛乐分析称，科学研究的瓶颈在于物理验证成本过高，而其公司 Acelegen 通过在免疫细胞中构建纳米工厂（REVO）产生独特数据，训练免疫药物与衰老生命模型，实现极高的数据生成效率。",
+   "节目探讨了 AI 对高等教育和科研品味的冲击，指出当 AI 压缩知识学习后，年轻人可能因缺乏正负反馈而导致 research taste 萎缩，如何验证 AI 科学家将变得极为稀缺。"
+  ],
+  "podcast": "张小珺Jùn｜商业访谈录",
+  "publishTime": 1797843834,
+  "seq": 9990625,
+  "status": "summarized",
+  "tags": [
+   "ai-labs",
+   "ai-infra",
+   "healthcare-pharma",
+   "semiconductors"
+  ],
+  "title": "161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来",
+  "url": "https://app.podwise.ai/dashboard/episodes/9990625",
+  "id": "9990625"
  },
  {
   "addedAt": "2026-12-21T11:46:39Z",
@@ -93,6 +140,30 @@
   "title": "Top 5 of 2026: #4: Kieran Goodwin",
   "url": "https://app.podwise.ai/dashboard/episodes/9986116",
   "id": "9986116"
+ },
+ {
+  "addedAt": "2026-12-21T23:46:29Z",
+  "durationMin": 67,
+  "hook": "→ 观点卡：私募另类资产管理与信贷周期",
+  "lang": "en",
+  "lines": [
+   "Apollo Asset Management Co-President Scott Kleinman notes that the firm's binding growth constraint is origination rather than capital, noting that the real limiter is finding and structuring enough attractive risk-return opportunities rather than raising more money.",
+   "Kleinman explains that once Apollo began managing its own insurance balance sheet, roughly half of its pro forma $1 trillion AUM became captive capital, transforming the client dialogue from pitching a new idea to inviting co-investment in a balance-sheet-backed asset.",
+   "On private markets and credit, Kleinman argues that Apollo avoided high-yield debt in December 2021 when yields hit 4.5% and commercial real estate cap rates reached 3%, while pointing out that private equity semi-liquid products for retail wealth present a profound liquidity mismatch.",
+   "He warns that the underappreciated systemic risk in the broader economy is AI CapEx, noting that public equity valuations are increasingly tied to a handful of companies making multi-trillion-dollar AI commitments whose expected ROI remains unproven."
+  ],
+  "podcast": "Capital Allocators – Inside the Institutional Investment Industry",
+  "publishTime": 1797842400,
+  "seq": 9986117,
+  "status": "summarized",
+  "tags": [
+   "private-equity",
+   "credit-and-rates",
+   "ai-capex"
+  ],
+  "title": "Top 5 of 2026: #5: Scott Kleinman",
+  "url": "https://app.podwise.ai/dashboard/episodes/9986117",
+  "id": "9986117"
  },
  {
   "addedAt": "2026-12-20T23:46:28Z",
