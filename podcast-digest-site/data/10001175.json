@@ -1,0 +1,24 @@
+{
+  "addedAt": "2026-12-23T05:46:32Z",
+  "durationMin": 30,
+  "hook": "→ 观点卡：AI资本开支回报率与AGI远期经济测算",
+  "lang": "en",
+  "lines": [
+    "Masayoshi Son argues that artificial superintelligence will surpass human capability across every domain by 2040, substituting roughly 20% of global GDP and generating around $25 trillion in annual profit.",
+    "Son warns that open-weight models pose severe risks due to a lack of brand accountability, while defending his multi-horse strategy across frontier labs, data centers, power infrastructure, and robotics.",
+    "Drawing parallels to the 2000 dot-com crash, Son views the current market correction as a predictable fourth-year wobble, emphasizing that unlike the dot-com era, chipmakers and power suppliers are already highly profitable.",
+    "Arm is positioned as the primary CPU architecture provider for the agentic AI second inning, while SoftBank integrates hardware, robotics, and frontier models to capture the physical and digital GDP transformation."
+  ],
+  "podcast": "In Good Company with Nicolai Tangen",
+  "publishTime": 1797998400,
+  "seq": 10001175,
+  "status": "summarized",
+  "tags": [
+    "ai-infra",
+    "ai-labs",
+    "robotics",
+    "semiconductors"
+  ],
+  "title": "Masayoshi Son: Superintelligence, Open-Source Risks and Lessons from the Dot-Com Era",
+  "url": "https://app.podwise.ai/dashboard/episodes/10001175"
+}
