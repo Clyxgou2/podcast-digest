@@ -23,6 +23,31 @@
   "id": "10007502"
  },
  {
+  "addedAt": "2026-12-23T23:46:31Z",
+  "durationMin": 56,
+  "hook": "→ 观点卡：AI 数据中心政治阻力与算力供应链监管",
+  "lang": "en",
+  "lines": [
+   "Anthony Scaramucci argues that Silicon Valley's transactional embrace of Donald Trump has created a dangerous two-tiered-system arrogance that will spark severe political backlash and backlash against tech leadership.",
+   "Data shows that 71% of Americans believe AI is advancing too quickly, 52% fear environmental harm, and 72% oppose local data centers, signaling a critical public relations crisis for the industry.",
+   "Scaramucci claims that national security agencies are deliberately pressuring NVIDIA CEO Jensen Huang over alleged sanctioned chip sales to Singapore, using punitive deterrence to signal other tech executives.",
+   "Despite impending political friction and inequality risks, Scaramucci remains bullish on markets, citing strong real interest rates driven by genuine private sector demand for AI data centers and capital expenditure."
+  ],
+  "podcast": "Big Technology Podcast",
+  "publishTime": 1798023600,
+  "seq": 10007521,
+  "status": "summarized",
+  "tags": [
+   "geopolitics-trade",
+   "ai-capex",
+   "ai-infra",
+   "macro"
+  ],
+  "title": "Will AI Survive The Politics Of 2027? — With Anthony Scaramucci",
+  "url": "https://app.podwise.ai/dashboard/episodes/10007521",
+  "id": "10007521"
+ },
+ {
   "addedAt": "2026-12-23T05:46:32Z",
   "durationMin": 30,
   "hook": "→ 观点卡：AI资本开支回报率与AGI远期经济测算",
