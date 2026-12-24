@@ -1,5 +1,28 @@
 [
  {
+  "addedAt": "2026-12-24T14:46:28Z",
+  "durationMin": 42,
+  "hook": "→ 观点卡：浏览器历史与商业模式演变",
+  "lang": "en",
+  "lines": [
+   "Marc Andreessen argues on Starting Greatness that starting a company is a brutal endeavor akin to chewing glass, warning founders that synthetic startups built without deeply held, organic ideas almost always fail.",
+   "Andreessen recounts how Mosaic emerged from 1989 internet-native immersion at the University of Illinois and transitioned to Netscape after interactive TV and gaming alternatives collapsed.",
+   "Netscape scaled rapidly before its August 1995 IPO, doubling revenue quarterly from $5 million to $40 million while remaining cash flow positive throughout.",
+   "Andreessen highlights three major historical misses: failing to build internet-scale money and trust transactions into the browser, failing to implement real names, and battling the US government over encryption export controls."
+  ],
+  "podcast": "The a16z Show",
+  "publishTime": 1798110000,
+  "seq": 10013936,
+  "status": "summarized",
+  "tags": [
+   "history",
+   "venture-capital"
+  ],
+  "title": "REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019]",
+  "url": "https://app.podwise.ai/dashboard/episodes/10013936",
+  "id": "10013936"
+ },
+ {
   "addedAt": "2026-12-24T11:46:31Z",
   "durationMin": 29,
   "lang": "en",
