@@ -1,5 +1,27 @@
 [
  {
+  "addedAt": "2026-12-24T02:46:27Z",
+  "durationMin": 78,
+  "lang": "en",
+  "lines": [
+   "Co-hosts Kyle Grieve and Shawn O'Malley analyze Berkshire Hathaway's post-Buffett structure across its $178 billion insurance float, wholly owned subsidiaries, and a $335 billion equity portfolio, grading the parent-level moat an A but subsidiaries a B-plus.",
+   "The hosts highlight structural risks including GEICO's narrowing edge versus Progressive, BNSF lagging peers on operating margins, Pacificorp wildfire litigation, and a $350 billion cash pile currently earning only 3.5 to 4 percent.",
+   "Gregory Abel demonstrates strong alignment by reinvesting his entire after-tax salary into open-market stock purchases, though his record faces scrutiny over BNSF's operational performance and lack of explicit per-share growth KPIs.",
+   "Using sum-of-the-parts and book-plus-float valuation methods, the hosts estimate intrinsic value north of $500 per B share against a current market price of around $580, suggesting limited near-term upside for new capital."
+  ],
+  "podcast": "The Investor's Podcast (We Study Billionaires)  - The Investor’s Podcast Network",
+  "publishTime": 1798074000,
+  "seq": 10010843,
+  "status": "summarized",
+  "tags": [
+   "equity-research",
+   "history"
+  ],
+  "title": "TIP871: Berkshire Hathaway (BRK.B): Built to Outlive Its Founder w/ Kyle Grieve & Shawn O’Malley",
+  "url": "https://app.podwise.ai/dashboard/episodes/10010843",
+  "id": "10010843"
+ },
+ {
   "addedAt": "2026-12-23T14:46:49Z",
   "durationMin": 78,
   "lang": "en",
