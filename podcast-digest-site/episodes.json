@@ -1,5 +1,29 @@
 [
  {
+  "addedAt": "2026-12-25T11:46:34Z",
+  "durationMin": 54,
+  "lang": "en",
+  "lines": [
+   "Danny Meyer explains how Shake Shack's international expansion began in reverse when a Kuwaiti licensee committed to 20 units while the brand only had three, funding domestic growth while preserving New York scarcity.",
+   "Meyer details how Shake Shack applies the 80-20 rule to maintain global consistency while adapting to local markets, alongside new beef futures hedging to combat inflation driven by shrinking cattle herds.",
+   "Meyer discusses the painful lessons of closing Tabla during the Great Recession due to mis-scaled fixed costs, contrasting it with Shake Shack's original kiosk that subsidized 11 Madison Park.",
+   "Meyer notes that the current restaurant economy is K-shaped, with high-end full-service dining and Shake Shack seeing robust traffic because their customer base is doing exceptionally well."
+  ],
+  "podcast": "Odd Lots",
+  "publishTime": 1798189200,
+  "seq": 10021441,
+  "status": "summarized",
+  "tags": [
+   "consumer",
+   "industrials",
+   "management-org",
+   "history"
+  ],
+  "title": "Danny Meyer on What It Takes to Scale a Restaurant",
+  "url": "https://app.podwise.ai/dashboard/episodes/10021441",
+  "id": "10021441"
+ },
+ {
   "addedAt": "2026-12-25T05:46:30Z",
   "durationMin": 49,
   "hook": "→ 观点卡：KKR商业模式与PE资本回报率",
@@ -21,6 +45,28 @@
   "title": "Henry Kravis: Building KKR, Lessons from Failed Deals and What Keeps Him Humble",
   "url": "https://app.podwise.ai/dashboard/episodes/10020557",
   "id": "10020557"
+ },
+ {
+  "addedAt": "2026-12-25T11:46:32Z",
+  "durationMin": 193,
+  "lang": "zh",
+  "lines": [
+   "嘉宾邓康明将组织拆解为无机骨架与有机血脉，强调组织本质是创始人有限内在的外化，必须从隐性的个人操作系统演进为显性的公共操作系统。",
+   "节目复盘了阿里从团伙制到事业部制及合伙人制度的演进，指出不存在最佳实践，只有最适配的实践，盲目照搬政委体系或中台极易遭遇水土不服。",
+   "嘉宾判断创始人模式与回归应被严格限定在危机时刻或战略级新业务拓展，常规退居幕后后不应因失落感盲目干预。",
+   "针对 AI 对组织的影响，嘉宾认为 AI 将改变组织的运行方式、节点与边界，但无法改变人性本质，真正的 AI 原生公司必须催生出全新商业模式而不仅是提效。"
+  ],
+  "podcast": "高能量",
+  "publishTime": 1798160400,
+  "seq": 10021259,
+  "status": "summarized",
+  "tags": [
+   "management-org",
+   "history"
+  ],
+  "title": "Vol.251 对话邓康明：跟（可能是）中国最懂组织的人聊组织与管理",
+  "url": "https://app.podwise.ai/dashboard/episodes/10021259",
+  "id": "10021259"
  },
  {
   "addedAt": "2026-12-24T14:46:28Z",
