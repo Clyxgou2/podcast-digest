@@ -1,5 +1,29 @@
 [
  {
+  "addedAt": "2026-12-25T23:46:31Z",
+  "durationMin": 32,
+  "hook": "→ 观点卡：Anthropic 收入爆发与前沿实验室商业化",
+  "lang": "en",
+  "lines": [
+   "Alex Kantrowitz concedes his skepticism was wrong, agreeing with Ranjan Roy that 2026 proved to be the year of agents driven by long-horizon capabilities and natural-language workflows.",
+   "Anthropic emerged as the story of the year, with revenue surging from roughly 4 billion dollars in 2025 to over 30 billion dollars in the first nine months of 2026 and capping the run with a successful IPO.",
+   "The hosts analyze OpenAI's mixed year, noting that ChatGPT's default verb status eroded amidst executive turnover, while Meta executed a major comeback with Muse.",
+   "The Jensen Huang affair served as the shock of the year, though the hosts note it has not yet altered the broader industry trajectory away from NVIDIA's hardware dominance."
+  ],
+  "podcast": "Big Technology Podcast",
+  "publishTime": 1798214400,
+  "seq": 10023336,
+  "status": "summarized",
+  "tags": [
+   "ai-agents",
+   "ai-labs",
+   "equity-research"
+  ],
+  "title": "2026 In Review: It Really Was The Year Of Agents!",
+  "url": "https://app.podwise.ai/dashboard/episodes/10023336",
+  "id": "10023336"
+ },
+ {
   "addedAt": "2026-12-25T14:46:30Z",
   "durationMin": 97,
   "lang": "en",
