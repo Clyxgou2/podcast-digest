@@ -1,0 +1,23 @@
+{
+  "addedAt": "2026-12-25T14:46:30Z",
+  "durationMin": 97,
+  "lang": "en",
+  "lines": [
+    "Former Apple software engineer Ken Kocienda details the early development of Safari and the original iPhone within an extreme secrecy and demo-driven culture led by Steve Jobs.",
+    "The Safari team achieved a browser three times faster than Internet Explorer by enforcing a daily performance rule where every code check-in had to pass a strict page load test without regression.",
+    "When touchscreen text entry stalled in late 2005, the entire Purple software team of roughly 20 people was reassigned to solve the keyboard problem, ultimately inventing autocorrect and dictionary assistance to bridge the gap of tactile feedback.",
+    "Kocienda notes that Apple deliberately excluded copy-and-paste from the first iPhone to protect the strict launch scope, relying on a press-and-hold magnifier and prioritizing the core software keyboard instead.",
+    "Steve Jobs evaluated software demos by holding himself as the ultimate customer and delivering decisive verdicts, expecting directly responsible individuals to defend their work with concrete proposals rather than presenting indecisive options."
+  ],
+  "podcast": "The a16z Show",
+  "publishTime": 1798196400,
+  "seq": 10021757,
+  "status": "summarized",
+  "tags": [
+    "history",
+    "product-design",
+    "management-org"
+  ],
+  "title": "REPLAY: Inside Apple Software Design [2019]",
+  "url": "https://app.podwise.ai/dashboard/episodes/10021757"
+}
