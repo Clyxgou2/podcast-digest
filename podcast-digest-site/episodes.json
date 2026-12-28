@@ -1,5 +1,51 @@
 [
  {
+  "addedAt": "2026-12-28T11:46:44Z",
+  "durationMin": 70,
+  "lang": "en",
+  "lines": [
+   "The guests discuss how economist Perry Mehrling's Money View reframes money as an interlocking hierarchy of balance-sheet promises, where the settlement constraint is the central organizing principle of the economy.",
+   "Iñaki Aldasoro notes that the Money View treats cash as positional rather than fixed, with bank deposits acting as cash for households and central bank reserves functioning as cash for the global system.",
+   "Brendan Greeley highlights how Mehrling's framework reveals that the 2008 crisis occurred when assets treated as cash-like in repo markets suddenly lost their liquidity, proving that liquidity is distinct from wealth.",
+   "Nathan Tankus critiques Mehrling's use of the term global dollar system, arguing that it intentionally minimizes the legal and jurisdictional construction inherent in the international currency hierarchy."
+  ],
+  "podcast": "Odd Lots",
+  "publishTime": 1798448400,
+  "seq": 10054971,
+  "status": "summarized",
+  "tags": [
+   "credit-and-rates",
+   "market-structure",
+   "history"
+  ],
+  "title": "Why We're Still Learning From Perry Mehrling (1959-2026)",
+  "url": "https://app.podwise.ai/dashboard/episodes/10054971",
+  "id": "10054971"
+ },
+ {
+  "addedAt": "2026-12-28T11:46:42Z",
+  "durationMin": 48,
+  "hook": "→ 观点卡：对冲基金多经理制与单经理制商业模式差异",
+  "lang": "en",
+  "lines": [
+   "Paul Enright argues that a single manager's unit of production is the exceptional idea focusing on slugging percentage, whereas a multi-manager pod shop's unit of production is the portfolio itself driven by breadth, batting average, and leverage.",
+   "He notes that approximately two-thirds of stock returns from 2011 to 2025 came from multiple expansion rather than earnings growth, leaving the amorphous multiple as a primary source of differentiation for concentrated stock pickers.",
+   "He advises analysts to perform long-half-life fundamental work themselves to avoid cognitive debt while using AI to automate short-half-life tasks such as consensus tracking and model maintenance.",
+   "He highlights that scaled multi-managers have transformed the industry talent dynamic by commanding more capital than talent and deploying a center book and dedicated data layers to support idea flow."
+  ],
+  "podcast": "Capital Allocators – Inside the Institutional Investment Industry",
+  "publishTime": 1798448400,
+  "seq": 10054979,
+  "status": "summarized",
+  "tags": [
+   "hedge-funds",
+   "equity-research"
+  ],
+  "title": "Top 5 of 2026: #3: Paul Enright",
+  "url": "https://app.podwise.ai/dashboard/episodes/10054979",
+  "id": "10054979"
+ },
+ {
   "addedAt": "2026-12-27T02:46:29Z",
   "durationMin": 83,
   "lang": "en",
