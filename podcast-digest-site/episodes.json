@@ -1,5 +1,52 @@
 [
  {
+  "addedAt": "2026-12-29T14:46:40Z",
+  "durationMin": 73,
+  "lang": "en",
+  "lines": [
+   "Max Levchin argues that AI drastically lowers the cost of validating ideas, shifting the primary constraint for entrepreneurs from execution bandwidth to the supply of high-quality 'what if' questions.",
+   "Levchin estimates current frontier models achieve a 70–75 score on his 'MaxBench' for replicating a PM-to-engineer workflow, predicting they will reach full parity within two years.",
+   "Affirm has scaled to $200 billion in loans by rejecting predatory practices like late fees and compound interest, while maintaining a customer base where over half are prime or super-prime borrowers.",
+   "Levchin emphasizes that sustainable growth at scale requires disciplined forecasting and a 'two-president' organizational structure that protects deep-work time for leadership to focus on long-term strategy.",
+   "The PayPal Mafia's success is attributed to a specific crucible of intense, pre-filtered talent working under extreme pressure, a dynamic Levchin notes is difficult to replicate in later-stage corporate environments."
+  ],
+  "podcast": "Invest Like the Best with Patrick O'Shaughnessy",
+  "publishTime": 1798549200,
+  "seq": 10072636,
+  "status": "summarized",
+  "tags": [
+   "ai-agents",
+   "enterprise-ai",
+   "fintech",
+   "management-org"
+  ],
+  "title": "Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]",
+  "url": "https://app.podwise.ai/dashboard/episodes/10072636",
+  "id": "10072636"
+ },
+ {
+  "addedAt": "2026-12-29T14:46:35Z",
+  "durationMin": 42,
+  "lang": "en",
+  "lines": [
+   "Netflix co-founder Reed Hastings explains that over-optimizing for short-term efficiency through process creation drove out creative mavericks at his first company, Pure Software, leaving it unable to adapt when the market shifted.",
+   "Hastings argues that company culture is defined by the behaviors that get people promoted or let go, and details Netflix's interdependent system of talent density, extreme candor, and rule removal designed as a cumulative spiral.",
+   "To counteract employee deference, leaders must actively farm for dissent by asking executives what they would change as CEO and responding to hard feedback with requests for more details rather than defensiveness.",
+   "The Qwikster misstep—a 60 percent price hike that caused the stock to drop 75 percent—taught Netflix to implement a written-confidence-vote practice where senior leaders score major decisions from plus-ten to minus-ten to surface collective doubt."
+  ],
+  "podcast": "The a16z Show",
+  "publishTime": 1798542000,
+  "seq": 10064755,
+  "status": "summarized",
+  "tags": [
+   "management-org",
+   "history"
+  ],
+  "title": "REPLAY: Designing a Culture of Reinvention [2020]",
+  "url": "https://app.podwise.ai/dashboard/episodes/10064755",
+  "id": "10064755"
+ },
+ {
   "addedAt": "2026-12-29T11:46:41Z",
   "durationMin": 69,
   "hook": "→ 观点卡：Gavin Baker 谈 AI 时代的公私联动交叉投资与概率论投资法",
