@@ -1,5 +1,29 @@
 [
  {
+  "addedAt": "2026-12-29T11:46:41Z",
+  "durationMin": 69,
+  "hook": "→ 观点卡：Gavin Baker 谈 AI 时代的公私联动交叉投资与概率论投资法",
+  "lang": "en",
+  "lines": [
+   "Gavin Baker, managing partner and CIO of Atreides Management, argues that the repeatable edge in fundamental investing resides in a small core of 2 to 10 individuals rather than a generic process, because any process-driven advantage that generates alpha is quickly arbitraged away.",
+   "He explains that Atreides replaces a traditional investment thesis with a quantitatively falsifiable investment hypothesis, deliberately rewarding analysts who prove the portfolio manager wrong to avoid emotional attachment to positions.",
+   "Baker notes that AI is the first technological trend where competitors across every layer of the stack are both public and private, making a combined public and venture-capital lens a structural advantage.",
+   "On portfolio construction, Baker emphasizes that position sizing must be conviction-adjusted risk-reward across tranches, and portfolio turnover should scale as a function of volatility rather than a fixed time horizon."
+  ],
+  "podcast": "Capital Allocators – Inside the Institutional Investment Industry",
+  "publishTime": 1798534800,
+  "seq": 10064508,
+  "status": "summarized",
+  "tags": [
+   "hedge-funds",
+   "venture-capital",
+   "equity-research"
+  ],
+  "title": "Top 5 of 2026: #2: Gavin Baker",
+  "url": "https://app.podwise.ai/dashboard/episodes/10064508",
+  "id": "10064508"
+ },
+ {
   "addedAt": "2026-12-28T23:46:29Z",
   "durationMin": 74,
   "lang": "zh",
