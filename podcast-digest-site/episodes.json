@@ -1,5 +1,26 @@
 [
  {
+  "addedAt": "2026-12-30T14:46:29Z",
+  "durationMin": 47,
+  "lang": "en",
+  "lines": [
+   "Ben Horowitz moderated a 2015 panel with director F. Gary Gray, Ice Cube, and cast members discussing the making and cultural impact of the biographical film Straight Outta Compton.",
+   "Ice Cube noted that the song 'Fuck tha Police' acted as a weapon against LAPD Chief Daryl Gates's policies, a stance vindicated later by the Rodney King incident and public skepticism toward police testimony.",
+   "Director F. Gary Gray highlighted the editorial challenge of distilling a decade of controversy into a universal brotherhood narrative, arguing that modern hip-hop figures like Kendrick Lamar owe their existence to N.W.A's foundational path."
+  ],
+  "podcast": "The a16z Show",
+  "publishTime": 1798628400,
+  "seq": 10081858,
+  "status": "summarized",
+  "tags": [
+   "history",
+   "society-work"
+  ],
+  "title": "REPLAY: Straight Outta Compton, The Interview [2015]",
+  "url": "https://app.podwise.ai/dashboard/episodes/10081858",
+  "id": "10081858"
+ },
+ {
   "addedAt": "2026-12-30T11:46:34Z",
   "durationMin": 64,
   "lang": "en",
