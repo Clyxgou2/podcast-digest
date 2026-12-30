@@ -1,0 +1,23 @@
+{
+  "addedAt": "2026-12-30T23:50:17Z",
+  "durationMin": 67,
+  "hook": "→ 观点卡：AI 对白领就业的实际冲击与静默招聘冻结",
+  "lang": "en",
+  "lines": [
+    "Alex Kantrowitz and guest Molly Graham discuss how labor data shows no mass AI-driven white-collar unemployment, with recent college graduate unemployment remaining at 5.2%.",
+    "The hosts argue that the true employment impact is a silent hiring freeze, citing Anthropic and AIDE research showing companies leaving roles unfilled rather than executing mass layoffs.",
+    "Global adoption remains nascent, with an OECD survey revealing only 6% of adults use AI for work daily and just a fifth of those applying it to their most important tasks.",
+    "Graham notes that while tiny AI-empowered teams can outrun legacy bureaucracies, single-player productivity gains must evolve into multiplayer workflows to avoid organizational strain and costly duplication."
+  ],
+  "podcast": "Big Technology Podcast",
+  "publishTime": 1798628400,
+  "seq": 10081874,
+  "status": "summarized",
+  "tags": [
+    "enterprise-ai",
+    "ai-agents",
+    "management-org"
+  ],
+  "title": "The Truth About How AI Is Changing Work — With Molly Graham",
+  "url": "https://app.podwise.ai/dashboard/episodes/10081874"
+}
