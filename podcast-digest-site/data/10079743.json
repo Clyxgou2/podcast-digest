@@ -1,0 +1,23 @@
+{
+  "addedAt": "2026-12-30T05:46:38Z",
+  "durationMin": 63,
+  "lang": "en",
+  "lines": [
+    "Verizon CEO Dan Schulman describes reversing five years of market share losses through massive structural surgery, including cutting 22% of management, replacing half of top leadership, and compressing a five-year AI stack timeline to nine months.",
+    "The company is aggressively driving AI-native operations, aiming for 50%+ productivity gains in customer service, scaling micro-segmentation to 10,000 segments, and automating keyboard-based tasks with AI agents by the end of 2027.",
+    "Schulman forecasts AGI within one to three years and quantum computing around 2029, arguing that organizational culture rather than technology is the primary binding constraint for adoption.",
+    "Addressing competition, he views satellite rivals as a manageable force, asserting that terrestrial networks remain dominant in urban and suburban areas where 98% of Verizon's revenues are generated."
+  ],
+  "podcast": "In Good Company with Nicolai Tangen",
+  "publishTime": 1798603200,
+  "seq": 10079743,
+  "status": "summarized",
+  "tags": [
+    "enterprise-ai",
+    "ai-infra",
+    "semiconductors",
+    "management-org"
+  ],
+  "title": "Verizon CEO: The Turnaround, Going AI-Native and the Cowboy Work Ethic",
+  "url": "https://app.podwise.ai/dashboard/episodes/10079743"
+}
