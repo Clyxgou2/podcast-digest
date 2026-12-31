@@ -1,5 +1,28 @@
 [
  {
+  "addedAt": "2026-12-31T11:46:29Z",
+  "durationMin": 66,
+  "lang": "en",
+  "lines": [
+   "Lou Crandall reflects on his 44-year career as a Fed watcher, recalling how the Fed's 1979-1982 reserve-targeting regime forced banks to borrow at the discount window under an incoherent, hand-tallied forecasting framework.",
+   "Crandall notes that the 1982 Garn-St Germain Act severed the link between monetary aggregates and the economy, quietly converting the system into an undisclosed shadow fed funds target.",
+   "The 1989 Thanksgiving episode and the 2019 repo blowup exposed how operational opacity and delayed Fed response to reserve constraints could trigger wild basis point swings in short-term funding markets.",
+   "Crandall warns that modern financial stability faces new unknowns from AI-driven risks, noting that risk transfer often hides hot spots without truly reducing systemic exposures."
+  ],
+  "podcast": "Odd Lots",
+  "publishTime": 1798707600,
+  "seq": 10108096,
+  "status": "summarized",
+  "tags": [
+   "macro",
+   "credit-and-rates",
+   "market-structure"
+  ],
+  "title": "What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career",
+  "url": "https://app.podwise.ai/dashboard/episodes/10108096",
+  "id": "10108096"
+ },
+ {
   "addedAt": "2026-12-31T02:46:32Z",
   "durationMin": 85,
   "hook": "→ 观点卡：Axon Enterprise 估值与股权激励稀释",
