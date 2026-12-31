@@ -1,5 +1,28 @@
 [
  {
+  "addedAt": "2026-12-31T02:46:32Z",
+  "durationMin": 85,
+  "hook": "→ 观点卡：Axon Enterprise 估值与股权激励稀释",
+  "lang": "en",
+  "lines": [
+   "Daniel Mahncke pitches Axon Enterprise as a near-monopoly built on a two-loop flywheel where TASER hardware opens police department doors and Evidence.com locks prosecutors and agencies into multi-year contracts.",
+   "The company boasts 126% net revenue retention and $16 billion in contracted bookings driven by bundled officer safety plans, though Shawn O'Malley notes valuation remains a major hurdle.",
+   "Despite operating software margins above 80%, stock-based compensation consumed nearly all GAAP operating profit over seven years and now runs at 23% of revenue under the aggressive XSP plan.",
+   "Daniel values shares near $260 against a trading price around $400, arguing the stock only becomes attractive below $300 even when assuming 20% annual revenue growth through 2031."
+  ],
+  "podcast": "The Investor's Podcast (We Study Billionaires)  - The Investor’s Podcast Network",
+  "publishTime": 1798678800,
+  "seq": 10104936,
+  "status": "summarized",
+  "tags": [
+   "equity-research",
+   "saas"
+  ],
+  "title": "TIP873: Axon Enterprise (AXON): 50% Drawdown on a Monopoly! w/ Daniel Mahncke & Shawn O’Malley",
+  "url": "https://app.podwise.ai/dashboard/episodes/10104936",
+  "id": "10104936"
+ },
+ {
   "addedAt": "2026-12-30T14:46:29Z",
   "durationMin": 47,
   "lang": "en",
