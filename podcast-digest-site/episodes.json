@@ -1,5 +1,27 @@
 [
  {
+  "addedAt": "2027-01-01T05:46:24Z",
+  "durationMin": 21,
+  "lang": "en",
+  "lines": [
+   "The episode highlights how bureaucracy, complacency, and arrogance threaten organizations, with IBM's Arvind Krishna noting that challenging the status quo requires living with the psychological readiness to be fired.",
+   "Panelists discuss key operational lessons, including Mala Gaonkar's warning against silo thinking and sunk-cost biases such as selling NVIDIA early, alongside Aliko Dangote's massive 20 billion dollar refinery project executed through sheer persistence.",
+   "Additional insights cover China's high-speed supply chain ecosystem enabled by localized manufacturing density, and Alexander Stubb's political lessons on separating personal identity from institutional roles."
+  ],
+  "podcast": "In Good Company with Nicolai Tangen",
+  "publishTime": 1798776000,
+  "seq": 10112904,
+  "status": "summarized",
+  "tags": [
+   "management-org",
+   "china",
+   "industrials"
+  ],
+  "title": "Bonus: Lessons from 2026",
+  "url": "https://app.podwise.ai/dashboard/episodes/10112904",
+  "id": "10112904"
+ },
+ {
   "addedAt": "2026-12-31T14:46:33Z",
   "durationMin": 67,
   "lang": "en",
