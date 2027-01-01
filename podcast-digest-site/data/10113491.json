@@ -1,0 +1,23 @@
+{
+  "addedAt": "2027-01-01T11:46:27Z",
+  "durationMin": 46,
+  "hook": "→ 观点卡：AI资本开支与能源约束",
+  "lang": "en",
+  "lines": [
+    "Tracy Alloway and Joe Weisenthal note that the Strait of Hormuz closure failed to trigger a catastrophic oil price spike due to rapid pipeline adjustments and Chinese strategic reserves.",
+    "The hosts argue that AI chip depreciation hype fizzled as older hardware retained unexpected value, while private credit and AI risk accumulated quietly on insurer balance sheets.",
+    "On government debt, they observe that political incentives block deficit reduction while a rising term premium signals that investors demand higher compensation for long-term US bonds.",
+    "Experts emphasize that AI military dangers stem from human-led deployment in drone swarms and submarine detection, where dual-use capabilities render traditional arms control ineffective."
+  ],
+  "podcast": "Odd Lots",
+  "publishTime": 1798794000,
+  "seq": 10113491,
+  "status": "summarized",
+  "tags": [
+    "macro",
+    "ai-infra",
+    "credit-and-rates"
+  ],
+  "title": "The Odd Lots 2026 AMA Episode",
+  "url": "https://app.podwise.ai/dashboard/episodes/10113491"
+}
