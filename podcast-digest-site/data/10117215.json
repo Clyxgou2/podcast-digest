@@ -1,0 +1,24 @@
+{
+  "addedAt": "2027-01-01T23:46:27Z",
+  "durationMin": 30,
+  "hook": "→ 观点卡：前沿实验室商业模式与模型内卷",
+  "lang": "en",
+  "lines": [
+    "The hosts predict that by 2027, autonomous knowledge work will expand into unstructured and creative workflows as users increasingly trust AI systems to execute end-to-end tasks like email marketing.",
+    "Small cross-functional AI pods with large token budgets are expected to replace legacy teams, completely redesigning work around outcomes as already seen at Amazon and Writer.",
+    "The hosts note that Anthropic and OpenAI face mounting backlash for intelligence hoarding and competing directly with their own customers, mirroring private-label retail practices and inviting potential antitrust scrutiny.",
+    "While one host expects OpenAI to avoid an IPO in 2026 due to valuation slips and lack of focus, the other argues that cheap compute commitments and top talent could still drive a modest public offering."
+  ],
+  "podcast": "Big Technology Podcast",
+  "publishTime": 1798819200,
+  "seq": 10117215,
+  "status": "summarized",
+  "tags": [
+    "ai-agents",
+    "ai-labs",
+    "enterprise-ai",
+    "saas"
+  ],
+  "title": "Alex and Ranjan's 2027 Predictions: Cyberattacks, Anthropic Backlash, End of the Interface, AI At Work",
+  "url": "https://app.podwise.ai/dashboard/episodes/10117215"
+}
