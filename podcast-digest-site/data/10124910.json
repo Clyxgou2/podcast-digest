@@ -1,0 +1,22 @@
+{
+  "addedAt": "2027-01-02T02:46:24Z",
+  "durationMin": 45,
+  "lang": "en",
+  "lines": [
+    "Kevin Kelly and Marc Andreessen argue that universal internet access is merely the starting point for a globally interconnected culture whose profound societal transformations are only beginning.",
+    "The speakers note that successful technologies like the iPhone and video conferencing required 25- to 50-year maturation periods, proving that timing is far more critical than the initial conceptual idea.",
+    "Andreessen highlights that AI represents a foundational architecture shift comparable to the cloud or internet, meaning it will completely rebuild all business software and search around direct answers.",
+    "The discussion outlines how biology is transitioning from empirical discovery to programmable engineering to reverse Eroom's Law, while compute scaling shifts from transistor density limits to specialized cloud chips."
+  ],
+  "podcast": "The a16z Show",
+  "publishTime": 1798844649,
+  "seq": 10124910,
+  "status": "summarized",
+  "tags": [
+    "ai-infra",
+    "venture-capital",
+    "history"
+  ],
+  "title": "REPLAY: Why We Should Be Optimistic About the Future [Jan, 2020]",
+  "url": "https://app.podwise.ai/dashboard/episodes/10124910"
+}
